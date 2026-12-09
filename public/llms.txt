@@ -26,6 +26,7 @@ Gros Trait est une bibliothèque libre de 234 emojis dessinés à la main : un g
 
 ## Pages
 
+- [Exemples en grand](https://gros-trait.fr/exemples/): les emojis utilisés en très grand (héros, cartes, fonds de section, bandeaux, couvertures), avec le code HTML et CSS.
 - [Catalogue complet pour les assistants](https://gros-trait.fr/llms-full.txt): la liste de tous les emojis, avec leurs mots-clés et leurs fichiers.
 - [Mentions légales](https://gros-trait.fr/mentions-legales/): éditeur, hébergeur, licences.
 - [Confidentialité](https://gros-trait.fr/confidentialite/): aucun cookie, aucune mesure d’audience.
