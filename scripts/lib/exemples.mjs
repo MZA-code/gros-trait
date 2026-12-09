@@ -223,33 +223,54 @@ export default [
   {
     id: 'fond',
     titre: 'Un fond de section',
-    texte: 'Les fichiers SVG servent aussi d’image de fond : en grand, en quinconce, ils font un papier peint. Le texte se pose dans une bulle au-dessus.',
+    texte: 'Huit cœurs géants rangés en damier derrière le texte, coupés par les bords : ça fait un papier peint, et il suit les réglages du trait et du tremblé. (Une image de fond en CSS, avec background-image: url(coeur.svg), marche aussi sans JavaScript, mais elle reste figée.)',
     html: `<section class="gt-fond">
+  <div class="gt-motif">
+    <gt-emoji name="coeur" label=""></gt-emoji>
+    <gt-emoji name="coeur-jaune" label=""></gt-emoji>
+    <gt-emoji name="coeur" label=""></gt-emoji>
+    <gt-emoji name="coeur-jaune" label=""></gt-emoji>
+    <gt-emoji name="coeur-jaune" label=""></gt-emoji>
+    <gt-emoji name="coeur" label=""></gt-emoji>
+    <gt-emoji name="coeur-jaune" label=""></gt-emoji>
+    <gt-emoji name="coeur" label=""></gt-emoji>
+  </div>
   <div class="gt-bulle">
     <h3>Bonne fête !</h3>
-    <p>Un motif de cœurs en 180 pixels, et un message au milieu.</p>
+    <p>Huit cœurs en très grand, et un message au milieu.</p>
   </div>
 </section>`,
     css: `.gt-fond {
+  position: relative;
+  overflow: hidden;
   display: grid;
   place-items: center;
   min-height: 420px;
   padding: 32px 16px;
   border: 6px solid #161616;
   border-radius: 32px;
-  background-color: #FF8FC7;
-  background-image: url(/svg/coeur.svg), url(/svg/coeur-jaune.svg);
-  background-size: 180px;
-  background-position: 0 0, 90px 90px;
+  background: #FF8FC7;
+}
+.gt-motif {
+  position: absolute;
+  inset: -40px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+.gt-motif gt-emoji { width: 100%; height: auto; aspect-ratio: 1; transform: rotate(-10deg); }
+.gt-motif gt-emoji:nth-child(even) { transform: rotate(12deg); }
+@media (max-width: 720px) {
+  .gt-motif { grid-template-columns: repeat(2, 1fr); }
 }
 .gt-bulle {
+  position: relative;
   background: #FFF6E8;
   color: #161616;
   border: 6px solid #161616;
   border-radius: 28px;
   padding: 24px 32px;
   text-align: center;
-  max-width: 420px;
+  max-width: 480px;
 }
 .gt-bulle h3 { font: 400 clamp(32px, 6vw, 56px)/1 'Titan One', sans-serif; margin: 0 0 8px; }
 .gt-bulle p { margin: 0; font-size: 18px; }`,
