@@ -40,6 +40,7 @@ const SHOTS = [
   ['accueil.png', '/', 1280, 800, 0],
   ['catalogue.png', '/', 1280, 800, 640],
   ['emoji.png', '/emoji/chat/', 1280, 800, 0],
+  ['exemples.png', '/exemples/', 1280, 1000, 0],
   ['agents.png', '/agents/', 1280, 800, 0],
   ['mobile.png', '/', 390, 800, 0],
 ];

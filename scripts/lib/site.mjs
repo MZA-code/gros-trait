@@ -5,6 +5,7 @@
  */
 import site from '../../src/site.mjs';
 import legal from '../../src/site/legal.mjs';
+import exemples from './exemples.mjs';
 
 export const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 export const abs = (path) => site.url + path;
@@ -35,12 +36,13 @@ function inline(text, vars) {
 const emojiImg = (slug, label, size, { lazy = true, net = false } = {}) =>
   `<gt-emoji name="${slug}" label="${esc(label)}"><img src="/${net ? 'svg-net' : 'svg'}/${slug}.svg" alt="${esc(label)}" width="${size}" height="${size}"${lazy ? ' loading="lazy"' : ''} decoding="async"></gt-emoji>`;
 
-function layout(ctx, { path, title, description, body, jsonld = [], og, noindex = false, nav = '' }) {
+function layout(ctx, { path, title, description, body, jsonld = [], og, noindex = false, nav = '', head = '' }) {
   const full = path === '/' ? title : `${title} — ${site.nom}`;
   const ogImage = abs(og || '/og/accueil.png');
   const ld = jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', ...j }).replace(/</g, '\\u003c')}</script>`).join('\n');
   const navItems = [
     ['emojis', '/#emojis', 'Les emojis'],
+    ['exemples', '/exemples/', 'Exemples'],
     ['utiliser', '/#utiliser', 'Les utiliser'],
     ['licence', '/#licence', 'Licence'],
     ['agents', '/agents/', 'Agents IA'],
@@ -69,7 +71,7 @@ ${site.googleVerification ? `<meta name="google-site-verification" content="${es
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/fonts/titan-one-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/rubik-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/site.css?v=${ctx.version}">
+<link rel="stylesheet" href="/site.css?v=${ctx.version}">${head ? '\n' + head : ''}
 <link rel="alternate" type="text/plain" href="/llms.txt" title="Présentation pour les assistants IA">
 <link rel="alternate" type="application/json" href="/agents.json" title="Index des emojis pour les agents IA">
 ${ld}
@@ -93,6 +95,7 @@ ${body}
     <div><p><b>${site.nom}</b> — ${plural(ctx.icons.length, 'emoji', 'emojis')} dessinés au gros trait, en SVG. Dessins sous licence CC BY 4.0, code sous licence MIT.</p></div>
     <nav aria-labelledby="pf-familles"><h2 id="pf-familles">Les familles</h2><ul>${fams}</ul></nav>
     <nav aria-labelledby="pf-infos"><h2 id="pf-infos">Informations</h2><ul>
+      <li><a href="/exemples/">Exemples en grand</a></li>
       <li><a href="/agents/">Pour les agents IA</a></li>
       <li><a href="/mentions-legales/">Mentions légales</a></li>
       <li><a href="/confidentialite/">Confidentialité</a></li>
@@ -178,6 +181,7 @@ ${ctx.icons.map((i) => tile(i, ctx)).join('\n')}
 <section class="band" id="utiliser" aria-labelledby="t-utiliser">
   <div class="wrap">
     <h2 class="disp sec" id="t-utiliser">Les utiliser</h2>
+    <p class="lead">Ils sont faits pour être vus en très grand : dans un bandeau, une carte, un fond de section. <a href="/exemples/">Voir les exemples en grand</a>, avec leur code à copier.</p>
     <div class="use">
       <div class="card drawn"><h3 class="disp">Le composant</h3><p>Ajoute le script une fois, puis écris le nom de l’emoji. Il se dessine à la taille du texte. <a href="/gros-trait.js" download>Télécharger gros-trait.js</a> (${ctx.kb} ko, sans dépendance).</p>
 ${code(`<script src="gros-trait.js"></script>
@@ -338,6 +342,58 @@ ${sameFam.filter((i) => i !== ic).map((i) => tile(i, ctx)).join('\n')}
   });
 }
 
+/** Page d'exemples : les emojis en très grand, chaque démo suivie de son code. */
+function exemplesPage(ctx) {
+  const n = ctx.icons.length;
+  const c = crumbs([['Accueil', '/'], ['Exemples', paths.info('exemples')]]);
+  const fill = (t) => t.replace(/\{n\}/g, n);
+  // Dans la démo, chaque <gt-emoji> reçoit son image : la page reste dessinée sans JavaScript.
+  const live = (html) => fill(html).replace(/<gt-emoji name="([^"]+)" label="([^"]*)"><\/gt-emoji>/g,
+    (m, slug, label) => `<gt-emoji name="${slug}" label="${label}"><img src="/svg/${slug}.svg" alt="${label}" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>`);
+  const sommaire = exemples.map((e) => `<li><a href="#${e.id}">${esc(e.titre)}</a></li>`).join('');
+  const blocs = exemples.map((e) => `<section class="ex" id="${e.id}" aria-labelledby="t-${e.id}">
+    <h2 class="disp ex-titre" id="t-${e.id}">${esc(e.titre)}</h2>
+    <p class="ex-texte">${esc(e.texte)}</p>
+    <div class="ex-demo">
+${live(e.html)}
+    </div>
+    <details class="ex-code"><summary>Le code de cet exemple</summary>
+      <p>HTML</p>
+${code(fill(e.html))}
+      <p>CSS</p>
+${code(e.css)}
+    </details>
+  </section>`).join('\n');
+  const body = `<div class="band"><div class="wrap">
+  ${c.html}
+  <h1 class="disp page-title">Exemples en grand</h1>
+  <p class="lead">${site.nom} n’est pas fait pour des petites icônes de 16 pixels. Le gros trait est pensé pour être agrandi : dans un bandeau, une carte, un fond de section, une couverture. Voici des idées, avec leur code à copier.</p>
+  <nav aria-label="Les exemples" class="ex-sommaire"><ul>${sommaire}</ul></nav>
+${blocs}
+  <section class="ex" aria-labelledby="t-conseils">
+    <h2 class="disp ex-titre" id="t-conseils">Quelques conseils</h2>
+    <ul class="ex-conseils">
+      <li><b>Laisse-le dépasser.</b> Un emoji coupé par le bord paraît plus grand qu’un emoji entier : <code>overflow: hidden</code> sur le bloc et des marges négatives sur le dessin.</li>
+      <li><b>Penche-le.</b> Une rotation de 8 à 20 degrés suffit à donner du mouvement.</li>
+      <li><b>Un aplat derrière.</b> Le trait est noir : sur un fond sombre, pose le dessin sur un bloc de couleur, sinon son contour disparaît.</li>
+      <li><b>Un seul géant par bloc.</b> Le gros trait attire l’œil : deux dessins énormes côte à côte se battent.</li>
+      <li><b>Joue sur le trait.</b> L’attribut <code>trait</code> (5 à 12) épaissit ou affine le dessin ; en très grand, 6 ou 7 donne un air plus léger.</li>
+      <li><b>Décoratif ou pas ?</b> <code>label=""</code> quand le dessin ne fait que décorer ; un vrai texte quand il porte le message.</li>
+      <li><b>Sans le composant.</b> Les fichiers SVG marchent aussi en <code>&lt;img&gt;</code> ou en <code>background-image</code>, à n’importe quelle taille.</li>
+    </ul>
+  </section>
+</div></div>`;
+  return layout(ctx, {
+    path: paths.info('exemples'),
+    nav: 'exemples',
+    title: 'Exemples en grand',
+    description: `Des idées pour utiliser les emojis de ${site.nom} en très grand : héros, cartes, fonds de section, bandeaux, couvertures d’article. Avec le code HTML et CSS à copier.`,
+    body,
+    head: `<style>\n${exemples.map((e) => e.css).join('\n')}\n</style>`,
+    jsonld: [c.ld],
+  });
+}
+
 /** Page pour les agents IA (et les développeurs pressés) : adresses stables, index, exemples. */
 function agents(ctx) {
   const n = ctx.icons.length;
@@ -490,6 +546,7 @@ export function pages(ctx) {
   const out = [['index.html', accueil(ctx), '/']];
   for (const f of ctx.families) out.push([`famille/${f.id}/index.html`, famille(ctx, f), paths.famille(f.id)]);
   for (const ic of ctx.icons) out.push([`emoji/${ic.slug}/index.html`, emoji(ctx, ic), paths.emoji(ic.slug)]);
+  out.push(['exemples/index.html', exemplesPage(ctx), paths.info('exemples')]);
   out.push(['agents/index.html', agents(ctx), paths.info('agents')]);
   for (const id of Object.keys(legal)) out.push([`${id}/index.html`, info(ctx, id), paths.info(id)]);
   out.push(['404.html', introuvable(ctx), null]);
@@ -528,6 +585,7 @@ ${ctx.families.map((f) => `- [${f.name}](${abs(paths.famille(f.id))}): ${f.descr
 
 ## Pages
 
+- [Exemples en grand](${abs(paths.info('exemples'))}): les emojis utilisés en très grand (héros, cartes, fonds de section, bandeaux, couvertures), avec le code HTML et CSS.
 - [Catalogue complet pour les assistants](${abs('/llms-full.txt')}): la liste de tous les emojis, avec leurs mots-clés et leurs fichiers.
 - [Mentions légales](${abs('/mentions-legales/')}): éditeur, hébergeur, licences.
 - [Confidentialité](${abs('/confidentialite/')}): aucun cookie, aucune mesure d’audience.

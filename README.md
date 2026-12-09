@@ -26,10 +26,22 @@ Tous les dessins suivent les mêmes règles, pour aller ensemble :
 | Le catalogue, avec recherche et réglages | La page d'un emoji |
 | --- | --- |
 | ![Recherche, familles, épaisseur du trait et tremblé au-dessus de la grille des emojis](docs/captures/catalogue.png) | ![La page de l'emoji Chat : grand dessin, mots-clés, réglages, aperçu aux petites tailles](docs/captures/emoji.png) |
-| **La page pour les agents IA** | **Sur mobile** |
-| ![La page « Pour les agents IA » : adresses des fichiers, index JSON et exemples](docs/captures/agents.png) | <img src="docs/captures/mobile.png" alt="La page d'accueil sur un écran de téléphone" width="240"> |
+| **Les exemples en grand** | **La page pour les agents IA** |
+| ![La page « Exemples en grand » : un bloc jaune avec une fusée géante qui déborde](docs/captures/exemples.png) | ![La page « Pour les agents IA » : adresses des fichiers, index JSON et exemples](docs/captures/agents.png) |
+| **Sur mobile** | |
+| <img src="docs/captures/mobile.png" alt="La page d'accueil sur un écran de téléphone" width="240"> | |
 
 ## Utilisation
+
+Gros Trait n'est pas fait pour des icônes de 16 pixels : le trait est pensé pour être agrandi, dans
+un bandeau, une carte, un fond de section ou une couverture, quitte à déborder du bloc. La page
+**[Exemples en grand](https://gros-trait.fr/exemples/)** montre six mises en page, avec leur code
+HTML et CSS à copier.
+
+```css
+.heros { overflow: hidden; }
+.heros gt-emoji { --gt-size: 460px; margin: -90px -110px -130px 0; transform: rotate(18deg); }
+```
 
 ### Le composant `<gt-emoji>`
 

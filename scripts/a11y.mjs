@@ -41,7 +41,7 @@ if (!existsSync(join(ROOT, 'dist', 'index.html'))) {
   process.exit(1);
 }
 
-const PAGES = ['/', '/famille/animaux/', '/emoji/chat/', '/emoji/chapeau-de-sorciere/', '/agents/', '/mentions-legales/', '/confidentialite/', '/accessibilite/', '/page-qui-n-existe-pas'];
+const PAGES = ['/', '/famille/animaux/', '/emoji/chat/', '/emoji/chapeau-de-sorciere/', '/exemples/', '/agents/', '/mentions-legales/', '/confidentialite/', '/accessibilite/', '/page-qui-n-existe-pas'];
 const { server, url } = await serve(0);
 const browser = await puppeteer.launch({ executablePath, headless: true, args: ['--no-sandbox'] });
 let fautes = 0;
