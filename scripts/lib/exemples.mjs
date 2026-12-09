@@ -89,6 +89,138 @@ export default [
 .gt-carte p { margin: 0; font-size: 17px; }`,
   },
   {
+    id: 'blanc-heros',
+    fond: 'blanc',
+    titre: 'Sur fond blanc : un héros sans cadre',
+    texte: 'Pas besoin de bloc de couleur : sur une page blanche, le trait noir suffit à détacher les dessins. Trois emojis qui se chevauchent forment une petite scène à côté du titre.',
+    html: `<section class="gt-scene-heros">
+  <div>
+    <h3>Les vacances commencent ici</h3>
+    <p>Réserve ton voyage en trois minutes, on s’occupe du reste.</p>
+    <a href="/#emojis">Partir</a>
+  </div>
+  <div class="gt-scene">
+    <gt-emoji name="soleil" label="" class="gt-s1"></gt-emoji>
+    <gt-emoji name="valise" label="" class="gt-s2"></gt-emoji>
+    <gt-emoji name="avion" label="" class="gt-s3"></gt-emoji>
+  </div>
+</section>`,
+    css: `.gt-scene-heros {
+  display: grid;
+  grid-template-columns: 1fr minmax(0, 500px);
+  gap: 32px;
+  align-items: center;
+  color: #161616;
+}
+.gt-scene-heros h3 {
+  font: 400 clamp(32px, 5.5vw, 64px)/1.05 'Titan One', sans-serif;
+  margin: 0 0 14px;
+}
+.gt-scene-heros p { font-size: 19px; margin: 0 0 24px; max-width: 30ch; }
+.gt-scene-heros a {
+  display: inline-block;
+  background: #FFC93C;
+  color: #161616;
+  border: 4px solid #161616;
+  border-radius: 999px;
+  padding: 14px 28px;
+  font-weight: 700;
+  text-decoration: none;
+}
+/* La scène : un carré, et des emojis placés en pourcentages */
+.gt-scene { position: relative; aspect-ratio: 1; }
+.gt-scene gt-emoji { position: absolute; height: auto; aspect-ratio: 1; }
+.gt-s1 { width: 52%; top: 4%; right: 0; }
+.gt-s2 { width: 66%; left: 16%; bottom: 2%; transform: rotate(6deg); }
+.gt-s3 { width: 48%; left: 2%; top: 16%; transform: rotate(-14deg); }
+@media (max-width: 640px) {
+  .gt-scene-heros { grid-template-columns: 1fr; }
+}`,
+  },
+  {
+    id: 'blanc-liste',
+    fond: 'blanc',
+    titre: 'Sur fond blanc : une liste d’avantages',
+    texte: 'Trois colonnes, un emoji de 150 pixels au-dessus de chaque titre, aucune carte autour. Les petits angles opposés évitent l’effet « rangée d’icônes ».',
+    html: `<ul class="gt-avantages">
+  <li><gt-emoji name="eclair" label=""></gt-emoji><h3>Rapide</h3><p>Tout est prêt en moins d’une minute.</p></li>
+  <li><gt-emoji name="cadenas" label=""></gt-emoji><h3>Protégé</h3><p>Tes données restent chez toi.</p></li>
+  <li><gt-emoji name="cadeau" label=""></gt-emoji><h3>Gratuit</h3><p>Pas d’essai, pas de carte bancaire.</p></li>
+</ul>`,
+    css: `.gt-avantages {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 40px 32px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  color: #161616;
+}
+.gt-avantages gt-emoji { --gt-size: 150px; transform: rotate(-8deg); }
+.gt-avantages li:nth-child(2) gt-emoji { transform: rotate(7deg); }
+.gt-avantages h3 { font: 400 30px/1.1 'Titan One', sans-serif; margin: 14px 0 6px; }
+.gt-avantages p { margin: 0; font-size: 17px; }`,
+  },
+  {
+    id: 'compo-fete',
+    titre: 'Une composition de fête',
+    texte: 'Quatre emojis de tailles très différentes, serrés les uns contre les autres : un gâteau au centre, un ballon derrière, un cadeau devant, des étincelles pour finir. On dirait une seule illustration.',
+    html: `<section class="gt-fete">
+  <h3>Joyeux anniversaire !</h3>
+  <div class="gt-fete-scene">
+    <gt-emoji name="ballon" label="" class="gt-f1"></gt-emoji>
+    <gt-emoji name="etincelles" label="" class="gt-f2"></gt-emoji>
+    <gt-emoji name="gateau" label="" class="gt-f3"></gt-emoji>
+    <gt-emoji name="cadeau" label="" class="gt-f4"></gt-emoji>
+  </div>
+</section>`,
+    css: `.gt-fete {
+  overflow: hidden;
+  background: #3DD68C;
+  color: #161616;
+  border: 6px solid #161616;
+  border-radius: 32px;
+  padding: 36px 16px 0;
+  text-align: center;
+}
+.gt-fete h3 { font: 400 clamp(30px, 5.5vw, 60px)/1.05 'Titan One', sans-serif; margin: 0; }
+.gt-fete-scene {
+  position: relative;
+  width: min(100%, 660px);
+  aspect-ratio: 4 / 3;
+  margin: 8px auto -4%; /* le bas de la scène passe sous le bord */
+}
+.gt-fete-scene gt-emoji { position: absolute; height: auto; aspect-ratio: 1; }
+.gt-f1 { width: 40%; left: 6%; top: 2%; transform: rotate(-12deg); }
+.gt-f2 { width: 22%; right: 12%; top: 4%; }
+.gt-f3 { width: 64%; left: 16%; bottom: 0; }
+.gt-f4 { width: 36%; right: 2%; bottom: 0; transform: rotate(9deg); }`,
+  },
+  {
+    id: 'compo-duo',
+    fond: 'blanc',
+    titre: 'Sur fond blanc : un duo qui se chevauche',
+    texte: 'Deux emojis seulement, l’un devant l’autre, penchés dans des sens opposés. Le plus petit passe devant : c’est lui qui donne la profondeur.',
+    html: `<figure class="gt-duo">
+  <div class="gt-duo-scene">
+    <gt-emoji name="cafe" label="" class="gt-d1"></gt-emoji>
+    <gt-emoji name="croissant" label="" class="gt-d2"></gt-emoji>
+  </div>
+  <figcaption>La pause de 10 h</figcaption>
+</figure>`,
+    css: `.gt-duo { margin: 0; text-align: center; color: #161616; }
+.gt-duo-scene {
+  position: relative;
+  width: min(100%, 460px);
+  aspect-ratio: 5 / 4;
+  margin: 0 auto;
+}
+.gt-duo-scene gt-emoji { position: absolute; height: auto; aspect-ratio: 1; }
+.gt-d1 { width: 70%; left: 0; top: 0; transform: rotate(-8deg); }
+.gt-d2 { width: 58%; right: 0; bottom: 0; transform: rotate(-24deg); }
+.gt-duo figcaption { font: 400 clamp(28px, 5vw, 48px)/1.1 'Titan One', sans-serif; margin-top: 8px; }`,
+  },
+  {
     id: 'fond',
     titre: 'Un fond de section',
     texte: 'Les fichiers SVG servent aussi d’image de fond : en grand, en quinconce, ils font un papier peint. Le texte se pose dans une bulle au-dessus.',

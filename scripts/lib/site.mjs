@@ -348,13 +348,13 @@ function exemplesPage(ctx) {
   const c = crumbs([['Accueil', '/'], ['Exemples', paths.info('exemples')]]);
   const fill = (t) => t.replace(/\{n\}/g, n);
   // Dans la démo, chaque <gt-emoji> reçoit son image : la page reste dessinée sans JavaScript.
-  const live = (html) => fill(html).replace(/<gt-emoji name="([^"]+)" label="([^"]*)"><\/gt-emoji>/g,
-    (m, slug, label) => `<gt-emoji name="${slug}" label="${label}"><img src="/svg/${slug}.svg" alt="${label}" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>`);
+  const live = (html) => fill(html).replace(/<gt-emoji name="([^"]+)" label="([^"]*)"([^>]*)><\/gt-emoji>/g,
+    (m, slug, label, rest) => `<gt-emoji name="${slug}" label="${label}"${rest}><img src="/svg/${slug}.svg" alt="${label}" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>`);
   const sommaire = exemples.map((e) => `<li><a href="#${e.id}">${esc(e.titre)}</a></li>`).join('');
   const blocs = exemples.map((e) => `<section class="ex" id="${e.id}" aria-labelledby="t-${e.id}">
     <h2 class="disp ex-titre" id="t-${e.id}">${esc(e.titre)}</h2>
     <p class="ex-texte">${esc(e.texte)}</p>
-    <div class="ex-demo">
+    <div class="ex-demo${e.fond === 'blanc' ? ' ex-blanc' : ''}">
 ${live(e.html)}
     </div>
     <details class="ex-code"><summary>Le code de cet exemple</summary>
@@ -367,7 +367,7 @@ ${code(e.css)}
   const body = `<div class="band"><div class="wrap">
   ${c.html}
   <h1 class="disp page-title">Exemples en grand</h1>
-  <p class="lead">${site.nom} n’est pas fait pour des petites icônes de 16 pixels. Le gros trait est pensé pour être agrandi : dans un bandeau, une carte, un fond de section, une couverture. Voici des idées, avec leur code à copier.</p>
+  <p class="lead">${site.nom} n’est pas fait pour des petites icônes de 16 pixels. Le gros trait est pensé pour être agrandi : dans un bandeau, une carte, un fond de section, une couverture, seul ou à plusieurs, sur une page blanche comme sur un aplat de couleur. Voici des idées, avec leur code à copier.</p>
   <nav aria-label="Les exemples" class="ex-sommaire"><ul>${sommaire}</ul></nav>
 ${blocs}
   <section class="ex" aria-labelledby="t-conseils">
@@ -376,7 +376,8 @@ ${blocs}
       <li><b>Laisse-le dépasser.</b> Un emoji coupé par le bord paraît plus grand qu’un emoji entier : <code>overflow: hidden</code> sur le bloc et des marges négatives sur le dessin.</li>
       <li><b>Penche-le.</b> Une rotation de 8 à 20 degrés suffit à donner du mouvement.</li>
       <li><b>Un aplat derrière.</b> Le trait est noir : sur un fond sombre, pose le dessin sur un bloc de couleur, sinon son contour disparaît.</li>
-      <li><b>Un seul géant par bloc.</b> Le gros trait attire l’œil : deux dessins énormes côte à côte se battent.</li>
+      <li><b>Compose plutôt qu’aligner.</b> Pour plusieurs dessins, fais-les se chevaucher, avec des tailles très différentes (un grand, un moyen, un petit) et des angles opposés. Côte à côte et à la même taille, ils redeviennent des icônes.</li>
+      <li><b>Sur fond blanc, rien à ajouter.</b> Le trait noir détache déjà le dessin : pas besoin de cadre ni d’ombre.</li>
       <li><b>Joue sur le trait.</b> L’attribut <code>trait</code> (5 à 12) épaissit ou affine le dessin ; en très grand, 6 ou 7 donne un air plus léger.</li>
       <li><b>Décoratif ou pas ?</b> <code>label=""</code> quand le dessin ne fait que décorer ; un vrai texte quand il porte le message.</li>
       <li><b>Sans le composant.</b> Les fichiers SVG marchent aussi en <code>&lt;img&gt;</code> ou en <code>background-image</code>, à n’importe quelle taille.</li>

@@ -35,7 +35,7 @@ Tous les dessins suivent les mêmes règles, pour aller ensemble :
 
 Gros Trait n'est pas fait pour des icônes de 16 pixels : le trait est pensé pour être agrandi, dans
 un bandeau, une carte, un fond de section ou une couverture, quitte à déborder du bloc. La page
-**[Exemples en grand](https://gros-trait.fr/exemples/)** montre six mises en page, avec leur code
+**[Exemples en grand](https://gros-trait.fr/exemples/)** montre dix mises en page (sur fond blanc, sur aplat de couleur, seuls ou en composition), avec leur code
 HTML et CSS à copier.
 
 ```css
