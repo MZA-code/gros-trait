@@ -3,6 +3,11 @@
  * des fonds. Chaque exemple est montré en vrai sur la page, puis son code est donné tel quel :
  * le HTML et le CSS affichés sont exactement ceux qui dessinent la démo.
  */
+/** Une rangée de cœurs pour le motif du fond de section. */
+const rangee = (slug, n = 8) =>
+  `    <div>\n${Array.from({ length: n }, () => `      <gt-emoji name="${slug}" label=""></gt-emoji>`).join('\n')}\n    </div>`;
+const motif = Array.from({ length: 6 }, (_, k) => rangee(k % 2 ? 'coeur-jaune' : 'coeur')).join('\n');
+
 export default [
   {
     id: 'heros',
@@ -223,21 +228,14 @@ export default [
   {
     id: 'fond',
     titre: 'Un fond de section',
-    texte: 'Huit cœurs géants rangés en damier derrière le texte, coupés par les bords : ça fait un papier peint, et il suit les réglages du trait et du tremblé. (Une image de fond en CSS, avec background-image: url(coeur.svg), marche aussi sans JavaScript, mais elle reste figée.)',
+    texte: 'Des cœurs de 180 pixels en rangées décalées, une rouge, une jaune : un vrai papier peint derrière le texte, qui suit les réglages du trait et du tremblé. Ajoute ou enlève des rangées selon la hauteur du bloc. (Une image de fond en CSS, avec background-image: url(coeur.svg), marche aussi sans JavaScript, mais elle reste figée.)',
     html: `<section class="gt-fond">
   <div class="gt-motif">
-    <gt-emoji name="coeur" label=""></gt-emoji>
-    <gt-emoji name="coeur-jaune" label=""></gt-emoji>
-    <gt-emoji name="coeur" label=""></gt-emoji>
-    <gt-emoji name="coeur-jaune" label=""></gt-emoji>
-    <gt-emoji name="coeur-jaune" label=""></gt-emoji>
-    <gt-emoji name="coeur" label=""></gt-emoji>
-    <gt-emoji name="coeur-jaune" label=""></gt-emoji>
-    <gt-emoji name="coeur" label=""></gt-emoji>
+${motif}
   </div>
   <div class="gt-bulle">
-    <h3>Bonne fête !</h3>
-    <p>Huit cœurs en très grand, et un message au milieu.</p>
+    <h3>Bonne fête\u00a0!</h3>
+    <p>Un papier peint de cœurs, et un message au milieu.</p>
   </div>
 </section>`,
     css: `.gt-fond {
@@ -251,17 +249,12 @@ export default [
   border-radius: 32px;
   background: #FF8FC7;
 }
-.gt-motif {
-  position: absolute;
-  inset: -40px;
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-}
-.gt-motif gt-emoji { width: 100%; height: auto; aspect-ratio: 1; transform: rotate(-10deg); }
-.gt-motif gt-emoji:nth-child(even) { transform: rotate(12deg); }
-@media (max-width: 720px) {
-  .gt-motif { grid-template-columns: repeat(2, 1fr); }
-}
+/* Le motif : des rangées de cœurs, une sur deux décalée d'une demi-largeur */
+.gt-motif { position: absolute; top: -50px; left: -60px; }
+.gt-motif div { display: flex; }
+.gt-motif div + div { margin-top: -90px; }
+.gt-motif div:nth-child(even) { margin-left: 90px; }
+.gt-motif gt-emoji { --gt-size: 180px; flex: none; }
 .gt-bulle {
   position: relative;
   background: #FFF6E8;
