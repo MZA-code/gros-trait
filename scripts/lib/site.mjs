@@ -126,7 +126,7 @@ const tile = (ic, ctx) => {
 };
 
 const options = () => `<div class="opts" data-js hidden>
-      <label for="trait">Épaisseur du trait <input id="trait" type="range" min="5" max="12" step="0.5" value="8"> <b id="traitv">8</b></label>
+      <label for="trait">Épaisseur du trait <input id="trait" type="range" min="5" max="12" step="0.5" value="8" autocomplete="off"> <b id="traitv">8</b></label>
       <div style="display:flex;align-items:center;gap:10px"><span id="tremble-l">Tremblé</span>
         <div class="seg" id="seg" role="group" aria-labelledby="tremble-l"><button type="button" data-m="non" aria-pressed="false">Non</button><button type="button" data-m="oui" aria-pressed="true">Oui</button><button type="button" data-m="anime" aria-pressed="false">Animé</button></div>
       </div>
@@ -369,6 +369,10 @@ ${code(e.css)}
   <h1 class="disp page-title">Exemples en grand</h1>
   <p class="lead">${site.nom} n’est pas fait pour des petites icônes de 16 pixels. Le gros trait est pensé pour être agrandi : dans un bandeau, une carte, un fond de section, une couverture, seul ou à plusieurs, sur une page blanche comme sur un aplat de couleur. Voici des idées, avec leur code à copier.</p>
   <nav aria-label="Les exemples" class="ex-sommaire"><ul>${sommaire}</ul></nav>
+  <div class="ex-reglages">
+    <p class="ex-reglages-titre" data-js hidden>Essaie les réglages sur toutes les démos de la page :</p>
+    ${options()}
+  </div>
 ${blocs}
   <section class="ex" aria-labelledby="t-conseils">
     <h2 class="disp ex-titre" id="t-conseils">Quelques conseils</h2>
@@ -377,6 +381,7 @@ ${blocs}
       <li><b>Penche-le.</b> Une rotation de 8 à 20 degrés suffit à donner du mouvement.</li>
       <li><b>Un aplat derrière.</b> Le trait est noir : sur un fond sombre, pose le dessin sur un bloc de couleur, sinon son contour disparaît.</li>
       <li><b>Compose plutôt qu’aligner.</b> Pour plusieurs dessins, fais-les se chevaucher, avec des tailles très différentes (un grand, un moyen, un petit) et des angles opposés. Côte à côte et à la même taille, ils redeviennent des icônes.</li>
+      <li><b>Avec ou sans mouvement.</b> <code>tremble="oui"</code> (par défaut) donne le léger tremblé du feutre, <code>tremble="non"</code> un trait net, <code>tremble="anime"</code> un trait qui « bout » en continu. L’animation s’arrête toute seule si le visiteur a demandé moins d’animations ; garde-la pour un seul dessin à la fois, celui qu’on doit remarquer.</li>
       <li><b>Sur fond blanc, rien à ajouter.</b> Le trait noir détache déjà le dessin : pas besoin de cadre ni d’ombre.</li>
       <li><b>Joue sur le trait.</b> L’attribut <code>trait</code> (5 à 12) épaissit ou affine le dessin ; en très grand, 6 ou 7 donne un air plus léger.</li>
       <li><b>Décoratif ou pas ?</b> <code>label=""</code> quand le dessin ne fait que décorer ; un vrai texte quand il porte le message.</li>

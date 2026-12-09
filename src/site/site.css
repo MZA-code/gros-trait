@@ -122,7 +122,12 @@ footer a{color:var(--ink)}
 footer p{margin:0;max-width:420px}
 /* Page d'exemples */
 .ex-sommaire ul{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;margin:18px 0 0;padding:0;font-weight:700}
-.ex{margin-top:72px}
+.ex-reglages{position:sticky;top:0;z-index:5;background:var(--bg);margin:24px 0 0;padding:4px 0 12px;border-bottom:3px solid var(--line)}
+.ex-reglages:not(:has(.opts:not([hidden]))){display:none}
+.ex-reglages-titre{margin:8px 0 0;font-weight:700}
+.ex-reglages .opts{margin-top:6px}
+.ex-reglages .msg:empty{display:none}
+.ex{margin-top:72px;scroll-margin-top:150px}
 .ex-titre{font-size:clamp(26px,4vw,40px);margin:0 0 8px}
 .ex-texte{font-size:18px;max-width:720px;margin:0 0 28px}
 .ex-demo{margin:0 0 20px}

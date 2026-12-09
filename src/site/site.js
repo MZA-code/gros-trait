@@ -35,7 +35,7 @@
   }
 
   // Réglages du trait et du tremblé
-  var cibles = function () { return $$('.grid gt-emoji, .stage gt-emoji, .big gt-emoji, .sizes gt-emoji'); };
+  var cibles = function () { return $$('.grid gt-emoji, .stage gt-emoji, .big gt-emoji, .sizes gt-emoji, .ex-demo gt-emoji'); };
   var trait = $('#trait');
   if (trait) {
     trait.addEventListener('input', function () {
