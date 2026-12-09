@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/fonts/titan-one-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/rubik-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/site.css?v=f7208f0eb9">
+<link rel="stylesheet" href="/site.css?v=cb4cf85d89">
 <style>
 .gt-heros {
   display: grid;
@@ -73,26 +73,108 @@
 .gt-carte:nth-child(even) gt-emoji { transform: rotate(8deg); }
 .gt-carte h3 { font: 400 28px/1.1 'Titan One', sans-serif; margin: 0 0 6px; }
 .gt-carte p { margin: 0; font-size: 17px; }
+.gt-scene-heros {
+  display: grid;
+  grid-template-columns: 1fr minmax(0, 500px);
+  gap: 32px;
+  align-items: center;
+  color: #161616;
+}
+.gt-scene-heros h3 {
+  font: 400 clamp(32px, 5.5vw, 64px)/1.05 'Titan One', sans-serif;
+  margin: 0 0 14px;
+}
+.gt-scene-heros p { font-size: 19px; margin: 0 0 24px; max-width: 30ch; }
+.gt-scene-heros a {
+  display: inline-block;
+  background: #FFC93C;
+  color: #161616;
+  border: 4px solid #161616;
+  border-radius: 999px;
+  padding: 14px 28px;
+  font-weight: 700;
+  text-decoration: none;
+}
+/* La scène : un carré, et des emojis placés en pourcentages */
+.gt-scene { position: relative; aspect-ratio: 1; }
+.gt-scene gt-emoji { position: absolute; height: auto; aspect-ratio: 1; }
+.gt-s1 { width: 52%; top: 4%; right: 0; }
+.gt-s2 { width: 66%; left: 16%; bottom: 2%; transform: rotate(6deg); }
+.gt-s3 { width: 48%; left: 2%; top: 16%; transform: rotate(-14deg); }
+@media (max-width: 640px) {
+  .gt-scene-heros { grid-template-columns: 1fr; }
+}
+.gt-avantages {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 40px 32px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  color: #161616;
+}
+.gt-avantages gt-emoji { --gt-size: 150px; transform: rotate(-8deg); }
+.gt-avantages li:nth-child(2) gt-emoji { transform: rotate(7deg); }
+.gt-avantages h3 { font: 400 30px/1.1 'Titan One', sans-serif; margin: 14px 0 6px; }
+.gt-avantages p { margin: 0; font-size: 17px; }
+.gt-fete {
+  overflow: hidden;
+  background: #3DD68C;
+  color: #161616;
+  border: 6px solid #161616;
+  border-radius: 32px;
+  padding: 36px 16px 0;
+  text-align: center;
+}
+.gt-fete h3 { font: 400 clamp(30px, 5.5vw, 60px)/1.05 'Titan One', sans-serif; margin: 0; }
+.gt-fete-scene {
+  position: relative;
+  width: min(100%, 660px);
+  aspect-ratio: 4 / 3;
+  margin: 8px auto -4%; /* le bas de la scène passe sous le bord */
+}
+.gt-fete-scene gt-emoji { position: absolute; height: auto; aspect-ratio: 1; }
+.gt-f1 { width: 40%; left: 6%; top: 2%; transform: rotate(-12deg); }
+.gt-f2 { width: 22%; right: 12%; top: 4%; }
+.gt-f3 { width: 64%; left: 16%; bottom: 0; }
+.gt-f4 { width: 36%; right: 2%; bottom: 0; transform: rotate(9deg); }
+.gt-duo { margin: 0; text-align: center; color: #161616; }
+.gt-duo-scene {
+  position: relative;
+  width: min(100%, 460px);
+  aspect-ratio: 5 / 4;
+  margin: 0 auto;
+}
+.gt-duo-scene gt-emoji { position: absolute; height: auto; aspect-ratio: 1; }
+.gt-d1 { width: 70%; left: 0; top: 0; transform: rotate(-8deg); }
+.gt-d2 { width: 58%; right: 0; bottom: 0; transform: rotate(-24deg); }
+.gt-duo figcaption { font: 400 clamp(28px, 5vw, 48px)/1.1 'Titan One', sans-serif; margin-top: 8px; }
 .gt-fond {
+  position: relative;
+  overflow: hidden;
   display: grid;
   place-items: center;
   min-height: 420px;
   padding: 32px 16px;
   border: 6px solid #161616;
   border-radius: 32px;
-  background-color: #FF8FC7;
-  background-image: url(/svg/coeur.svg), url(/svg/coeur-jaune.svg);
-  background-size: 180px;
-  background-position: 0 0, 90px 90px;
+  background: #FF8FC7;
 }
+/* Le motif : des rangées de cœurs, une sur deux décalée d'une demi-largeur */
+.gt-motif { position: absolute; top: -50px; left: -60px; }
+.gt-motif div { display: flex; }
+.gt-motif div + div { margin-top: -90px; }
+.gt-motif div:nth-child(even) { margin-left: 90px; }
+.gt-motif gt-emoji { --gt-size: 180px; flex: none; }
 .gt-bulle {
+  position: relative;
   background: #FFF6E8;
   color: #161616;
   border: 6px solid #161616;
   border-radius: 28px;
   padding: 24px 32px;
   text-align: center;
-  max-width: 420px;
+  max-width: 480px;
 }
 .gt-bulle h3 { font: 400 clamp(32px, 6vw, 56px)/1 'Titan One', sans-serif; margin: 0 0 8px; }
 .gt-bulle p { margin: 0; font-size: 18px; }
@@ -172,8 +254,8 @@
 <link rel="alternate" type="text/plain" href="/llms.txt" title="Présentation pour les assistants IA">
 <link rel="alternate" type="application/json" href="/agents.json" title="Index des emojis pour les agents IA">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://gros-trait.fr/"},{"@type":"ListItem","position":2,"name":"Exemples","item":"https://gros-trait.fr/exemples/"}]}</script>
-<script src="/gros-trait.js?v=f7208f0eb9" defer></script>
-<script src="/site.js?v=f7208f0eb9" defer></script>
+<script src="/gros-trait.js?v=cb4cf85d89" defer></script>
+<script src="/site.js?v=cb4cf85d89" defer></script>
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
@@ -188,8 +270,18 @@
 <div class="band"><div class="wrap">
   <nav class="crumbs" aria-label="Fil d’Ariane"><ol><li><a href="/">Accueil</a></li><li aria-current="page">Exemples</li></ol></nav>
   <h1 class="disp page-title">Exemples en grand</h1>
-  <p class="lead">Gros Trait n’est pas fait pour des petites icônes de 16 pixels. Le gros trait est pensé pour être agrandi : dans un bandeau, une carte, un fond de section, une couverture. Voici des idées, avec leur code à copier.</p>
-  <nav aria-label="Les exemples" class="ex-sommaire"><ul><li><a href="#heros">Un héros qui déborde</a></li><li><a href="#cartes">Des cartes avec un autocollant géant</a></li><li><a href="#fond">Un fond de section</a></li><li><a href="#bandeau">Un bandeau d’appel</a></li><li><a href="#couverture">Une couverture d’article</a></li><li><a href="#vide">Une page vide ou une erreur</a></li></ul></nav>
+  <p class="lead">Gros Trait n’est pas fait pour des petites icônes de 16 pixels. Le gros trait est pensé pour être agrandi : dans un bandeau, une carte, un fond de section, une couverture, seul ou à plusieurs, sur une page blanche comme sur un aplat de couleur. Voici des idées, avec leur code à copier.</p>
+  <nav aria-label="Les exemples" class="ex-sommaire"><ul><li><a href="#heros">Un héros qui déborde</a></li><li><a href="#cartes">Des cartes avec un autocollant géant</a></li><li><a href="#blanc-heros">Sur fond blanc : un héros sans cadre</a></li><li><a href="#blanc-liste">Sur fond blanc : une liste d’avantages</a></li><li><a href="#compo-fete">Une composition de fête</a></li><li><a href="#compo-duo">Sur fond blanc : un duo qui se chevauche</a></li><li><a href="#fond">Un fond de section</a></li><li><a href="#bandeau">Un bandeau d’appel</a></li><li><a href="#couverture">Une couverture d’article</a></li><li><a href="#vide">Une page vide ou une erreur</a></li></ul></nav>
+  <div class="ex-reglages">
+    <p class="ex-reglages-titre" data-js hidden>Essaie les réglages sur toutes les démos de la page :</p>
+    <div class="opts" data-js hidden>
+      <label for="trait">Épaisseur du trait <input id="trait" type="range" min="5" max="12" step="0.5" value="8" autocomplete="off"> <b id="traitv">8</b></label>
+      <div style="display:flex;align-items:center;gap:10px"><span id="tremble-l">Tremblé</span>
+        <div class="seg" id="seg" role="group" aria-labelledby="tremble-l"><button type="button" data-m="non" aria-pressed="false">Non</button><button type="button" data-m="oui" aria-pressed="true">Oui</button><button type="button" data-m="anime" aria-pressed="false">Animé</button></div>
+      </div>
+      <p class="msg" id="seg-msg" role="status"></p>
+    </div>
+  </div>
 <section class="ex" id="heros" aria-labelledby="t-heros">
     <h2 class="disp ex-titre" id="t-heros">Un héros qui déborde</h2>
     <p class="ex-texte">Le dessin dépasse du bloc et se fait couper par le bord. C’est ce qui donne l’effet « zoomé » : on ne voit qu’une partie de l’emoji, et il paraît énorme.</p>
@@ -308,46 +400,358 @@
 .gt-carte p { margin: 0; font-size: 17px; }</code></pre>
     </details>
   </section>
+<section class="ex" id="blanc-heros" aria-labelledby="t-blanc-heros">
+    <h2 class="disp ex-titre" id="t-blanc-heros">Sur fond blanc : un héros sans cadre</h2>
+    <p class="ex-texte">Pas besoin de bloc de couleur : sur une page blanche, le trait noir suffit à détacher les dessins. Trois emojis qui se chevauchent forment une petite scène à côté du titre.</p>
+    <div class="ex-demo ex-blanc">
+<section class="gt-scene-heros">
+  <div>
+    <h3>Les vacances commencent ici</h3>
+    <p>Réserve ton voyage en trois minutes, on s’occupe du reste.</p>
+    <a href="/#emojis">Partir</a>
+  </div>
+  <div class="gt-scene">
+    <gt-emoji name="soleil" label="" class="gt-s1"><img src="/svg/soleil.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+    <gt-emoji name="valise" label="" class="gt-s2"><img src="/svg/valise.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+    <gt-emoji name="avion" label="" class="gt-s3"><img src="/svg/avion.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+  </div>
+</section>
+    </div>
+    <details class="ex-code"><summary>Le code de cet exemple</summary>
+      <p>HTML</p>
+<pre class="code"><button class="cp" type="button" data-js hidden>Copier</button><code>&lt;section class=&quot;gt-scene-heros&quot;&gt;
+  &lt;div&gt;
+    &lt;h3&gt;Les vacances commencent ici&lt;/h3&gt;
+    &lt;p&gt;Réserve ton voyage en trois minutes, on s’occupe du reste.&lt;/p&gt;
+    &lt;a href=&quot;/#emojis&quot;&gt;Partir&lt;/a&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;gt-scene&quot;&gt;
+    &lt;gt-emoji name=&quot;soleil&quot; label=&quot;&quot; class=&quot;gt-s1&quot;&gt;&lt;/gt-emoji&gt;
+    &lt;gt-emoji name=&quot;valise&quot; label=&quot;&quot; class=&quot;gt-s2&quot;&gt;&lt;/gt-emoji&gt;
+    &lt;gt-emoji name=&quot;avion&quot; label=&quot;&quot; class=&quot;gt-s3&quot;&gt;&lt;/gt-emoji&gt;
+  &lt;/div&gt;
+&lt;/section&gt;</code></pre>
+      <p>CSS</p>
+<pre class="code"><button class="cp" type="button" data-js hidden>Copier</button><code>.gt-scene-heros {
+  display: grid;
+  grid-template-columns: 1fr minmax(0, 500px);
+  gap: 32px;
+  align-items: center;
+  color: #161616;
+}
+.gt-scene-heros h3 {
+  font: 400 clamp(32px, 5.5vw, 64px)/1.05 &#39;Titan One&#39;, sans-serif;
+  margin: 0 0 14px;
+}
+.gt-scene-heros p { font-size: 19px; margin: 0 0 24px; max-width: 30ch; }
+.gt-scene-heros a {
+  display: inline-block;
+  background: #FFC93C;
+  color: #161616;
+  border: 4px solid #161616;
+  border-radius: 999px;
+  padding: 14px 28px;
+  font-weight: 700;
+  text-decoration: none;
+}
+/* La scène : un carré, et des emojis placés en pourcentages */
+.gt-scene { position: relative; aspect-ratio: 1; }
+.gt-scene gt-emoji { position: absolute; height: auto; aspect-ratio: 1; }
+.gt-s1 { width: 52%; top: 4%; right: 0; }
+.gt-s2 { width: 66%; left: 16%; bottom: 2%; transform: rotate(6deg); }
+.gt-s3 { width: 48%; left: 2%; top: 16%; transform: rotate(-14deg); }
+@media (max-width: 640px) {
+  .gt-scene-heros { grid-template-columns: 1fr; }
+}</code></pre>
+    </details>
+  </section>
+<section class="ex" id="blanc-liste" aria-labelledby="t-blanc-liste">
+    <h2 class="disp ex-titre" id="t-blanc-liste">Sur fond blanc : une liste d’avantages</h2>
+    <p class="ex-texte">Trois colonnes, un emoji de 150 pixels au-dessus de chaque titre, aucune carte autour. Les petits angles opposés évitent l’effet « rangée d’icônes ».</p>
+    <div class="ex-demo ex-blanc">
+<ul class="gt-avantages">
+  <li><gt-emoji name="eclair" label=""><img src="/svg/eclair.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji><h3>Rapide</h3><p>Tout est prêt en moins d’une minute.</p></li>
+  <li><gt-emoji name="cadenas" label=""><img src="/svg/cadenas.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji><h3>Protégé</h3><p>Tes données restent chez toi.</p></li>
+  <li><gt-emoji name="cadeau" label=""><img src="/svg/cadeau.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji><h3>Gratuit</h3><p>Pas d’essai, pas de carte bancaire.</p></li>
+</ul>
+    </div>
+    <details class="ex-code"><summary>Le code de cet exemple</summary>
+      <p>HTML</p>
+<pre class="code"><button class="cp" type="button" data-js hidden>Copier</button><code>&lt;ul class=&quot;gt-avantages&quot;&gt;
+  &lt;li&gt;&lt;gt-emoji name=&quot;eclair&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;&lt;h3&gt;Rapide&lt;/h3&gt;&lt;p&gt;Tout est prêt en moins d’une minute.&lt;/p&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;gt-emoji name=&quot;cadenas&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;&lt;h3&gt;Protégé&lt;/h3&gt;&lt;p&gt;Tes données restent chez toi.&lt;/p&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;gt-emoji name=&quot;cadeau&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;&lt;h3&gt;Gratuit&lt;/h3&gt;&lt;p&gt;Pas d’essai, pas de carte bancaire.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+      <p>CSS</p>
+<pre class="code"><button class="cp" type="button" data-js hidden>Copier</button><code>.gt-avantages {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 40px 32px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  color: #161616;
+}
+.gt-avantages gt-emoji { --gt-size: 150px; transform: rotate(-8deg); }
+.gt-avantages li:nth-child(2) gt-emoji { transform: rotate(7deg); }
+.gt-avantages h3 { font: 400 30px/1.1 &#39;Titan One&#39;, sans-serif; margin: 14px 0 6px; }
+.gt-avantages p { margin: 0; font-size: 17px; }</code></pre>
+    </details>
+  </section>
+<section class="ex" id="compo-fete" aria-labelledby="t-compo-fete">
+    <h2 class="disp ex-titre" id="t-compo-fete">Une composition de fête</h2>
+    <p class="ex-texte">Quatre emojis de tailles très différentes, serrés les uns contre les autres : un gâteau au centre, un ballon derrière, un cadeau devant, des étincelles pour finir. On dirait une seule illustration.</p>
+    <div class="ex-demo">
+<section class="gt-fete">
+  <h3>Joyeux anniversaire !</h3>
+  <div class="gt-fete-scene">
+    <gt-emoji name="ballon" label="" class="gt-f1"><img src="/svg/ballon.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+    <gt-emoji name="etincelles" label="" class="gt-f2"><img src="/svg/etincelles.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+    <gt-emoji name="gateau" label="" class="gt-f3"><img src="/svg/gateau.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+    <gt-emoji name="cadeau" label="" class="gt-f4"><img src="/svg/cadeau.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+  </div>
+</section>
+    </div>
+    <details class="ex-code"><summary>Le code de cet exemple</summary>
+      <p>HTML</p>
+<pre class="code"><button class="cp" type="button" data-js hidden>Copier</button><code>&lt;section class=&quot;gt-fete&quot;&gt;
+  &lt;h3&gt;Joyeux anniversaire !&lt;/h3&gt;
+  &lt;div class=&quot;gt-fete-scene&quot;&gt;
+    &lt;gt-emoji name=&quot;ballon&quot; label=&quot;&quot; class=&quot;gt-f1&quot;&gt;&lt;/gt-emoji&gt;
+    &lt;gt-emoji name=&quot;etincelles&quot; label=&quot;&quot; class=&quot;gt-f2&quot;&gt;&lt;/gt-emoji&gt;
+    &lt;gt-emoji name=&quot;gateau&quot; label=&quot;&quot; class=&quot;gt-f3&quot;&gt;&lt;/gt-emoji&gt;
+    &lt;gt-emoji name=&quot;cadeau&quot; label=&quot;&quot; class=&quot;gt-f4&quot;&gt;&lt;/gt-emoji&gt;
+  &lt;/div&gt;
+&lt;/section&gt;</code></pre>
+      <p>CSS</p>
+<pre class="code"><button class="cp" type="button" data-js hidden>Copier</button><code>.gt-fete {
+  overflow: hidden;
+  background: #3DD68C;
+  color: #161616;
+  border: 6px solid #161616;
+  border-radius: 32px;
+  padding: 36px 16px 0;
+  text-align: center;
+}
+.gt-fete h3 { font: 400 clamp(30px, 5.5vw, 60px)/1.05 &#39;Titan One&#39;, sans-serif; margin: 0; }
+.gt-fete-scene {
+  position: relative;
+  width: min(100%, 660px);
+  aspect-ratio: 4 / 3;
+  margin: 8px auto -4%; /* le bas de la scène passe sous le bord */
+}
+.gt-fete-scene gt-emoji { position: absolute; height: auto; aspect-ratio: 1; }
+.gt-f1 { width: 40%; left: 6%; top: 2%; transform: rotate(-12deg); }
+.gt-f2 { width: 22%; right: 12%; top: 4%; }
+.gt-f3 { width: 64%; left: 16%; bottom: 0; }
+.gt-f4 { width: 36%; right: 2%; bottom: 0; transform: rotate(9deg); }</code></pre>
+    </details>
+  </section>
+<section class="ex" id="compo-duo" aria-labelledby="t-compo-duo">
+    <h2 class="disp ex-titre" id="t-compo-duo">Sur fond blanc : un duo qui se chevauche</h2>
+    <p class="ex-texte">Deux emojis seulement, l’un devant l’autre, penchés dans des sens opposés. Le plus petit passe devant : c’est lui qui donne la profondeur.</p>
+    <div class="ex-demo ex-blanc">
+<figure class="gt-duo">
+  <div class="gt-duo-scene">
+    <gt-emoji name="cafe" label="" class="gt-d1"><img src="/svg/cafe.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+    <gt-emoji name="croissant" label="" class="gt-d2"><img src="/svg/croissant.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+  </div>
+  <figcaption>La pause de 10 h</figcaption>
+</figure>
+    </div>
+    <details class="ex-code"><summary>Le code de cet exemple</summary>
+      <p>HTML</p>
+<pre class="code"><button class="cp" type="button" data-js hidden>Copier</button><code>&lt;figure class=&quot;gt-duo&quot;&gt;
+  &lt;div class=&quot;gt-duo-scene&quot;&gt;
+    &lt;gt-emoji name=&quot;cafe&quot; label=&quot;&quot; class=&quot;gt-d1&quot;&gt;&lt;/gt-emoji&gt;
+    &lt;gt-emoji name=&quot;croissant&quot; label=&quot;&quot; class=&quot;gt-d2&quot;&gt;&lt;/gt-emoji&gt;
+  &lt;/div&gt;
+  &lt;figcaption&gt;La pause de 10 h&lt;/figcaption&gt;
+&lt;/figure&gt;</code></pre>
+      <p>CSS</p>
+<pre class="code"><button class="cp" type="button" data-js hidden>Copier</button><code>.gt-duo { margin: 0; text-align: center; color: #161616; }
+.gt-duo-scene {
+  position: relative;
+  width: min(100%, 460px);
+  aspect-ratio: 5 / 4;
+  margin: 0 auto;
+}
+.gt-duo-scene gt-emoji { position: absolute; height: auto; aspect-ratio: 1; }
+.gt-d1 { width: 70%; left: 0; top: 0; transform: rotate(-8deg); }
+.gt-d2 { width: 58%; right: 0; bottom: 0; transform: rotate(-24deg); }
+.gt-duo figcaption { font: 400 clamp(28px, 5vw, 48px)/1.1 &#39;Titan One&#39;, sans-serif; margin-top: 8px; }</code></pre>
+    </details>
+  </section>
 <section class="ex" id="fond" aria-labelledby="t-fond">
     <h2 class="disp ex-titre" id="t-fond">Un fond de section</h2>
-    <p class="ex-texte">Les fichiers SVG servent aussi d’image de fond : en grand, en quinconce, ils font un papier peint. Le texte se pose dans une bulle au-dessus.</p>
+    <p class="ex-texte">Des cœurs de 180 pixels en rangées décalées, une rouge, une jaune : un vrai papier peint derrière le texte, qui suit les réglages du trait et du tremblé. Ajoute ou enlève des rangées selon la hauteur du bloc. (Une image de fond en CSS, avec background-image: url(coeur.svg), marche aussi sans JavaScript, mais elle reste figée.)</p>
     <div class="ex-demo">
 <section class="gt-fond">
+  <div class="gt-motif">
+    <div>
+      <gt-emoji name="coeur" label=""><img src="/svg/coeur.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur" label=""><img src="/svg/coeur.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur" label=""><img src="/svg/coeur.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur" label=""><img src="/svg/coeur.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur" label=""><img src="/svg/coeur.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur" label=""><img src="/svg/coeur.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur" label=""><img src="/svg/coeur.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur" label=""><img src="/svg/coeur.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+    </div>
+    <div>
+      <gt-emoji name="coeur-jaune" label=""><img src="/svg/coeur-jaune.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur-jaune" label=""><img src="/svg/coeur-jaune.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur-jaune" label=""><img src="/svg/coeur-jaune.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur-jaune" label=""><img src="/svg/coeur-jaune.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur-jaune" label=""><img src="/svg/coeur-jaune.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur-jaune" label=""><img src="/svg/coeur-jaune.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur-jaune" label=""><img src="/svg/coeur-jaune.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur-jaune" label=""><img src="/svg/coeur-jaune.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+    </div>
+    <div>
+      <gt-emoji name="coeur" label=""><img src="/svg/coeur.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur" label=""><img src="/svg/coeur.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur" label=""><img src="/svg/coeur.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur" label=""><img src="/svg/coeur.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur" label=""><img src="/svg/coeur.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur" label=""><img src="/svg/coeur.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur" label=""><img src="/svg/coeur.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur" label=""><img src="/svg/coeur.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+    </div>
+    <div>
+      <gt-emoji name="coeur-jaune" label=""><img src="/svg/coeur-jaune.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur-jaune" label=""><img src="/svg/coeur-jaune.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur-jaune" label=""><img src="/svg/coeur-jaune.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur-jaune" label=""><img src="/svg/coeur-jaune.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur-jaune" label=""><img src="/svg/coeur-jaune.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur-jaune" label=""><img src="/svg/coeur-jaune.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur-jaune" label=""><img src="/svg/coeur-jaune.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur-jaune" label=""><img src="/svg/coeur-jaune.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+    </div>
+    <div>
+      <gt-emoji name="coeur" label=""><img src="/svg/coeur.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur" label=""><img src="/svg/coeur.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur" label=""><img src="/svg/coeur.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur" label=""><img src="/svg/coeur.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur" label=""><img src="/svg/coeur.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur" label=""><img src="/svg/coeur.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur" label=""><img src="/svg/coeur.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur" label=""><img src="/svg/coeur.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+    </div>
+    <div>
+      <gt-emoji name="coeur-jaune" label=""><img src="/svg/coeur-jaune.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur-jaune" label=""><img src="/svg/coeur-jaune.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur-jaune" label=""><img src="/svg/coeur-jaune.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur-jaune" label=""><img src="/svg/coeur-jaune.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur-jaune" label=""><img src="/svg/coeur-jaune.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur-jaune" label=""><img src="/svg/coeur-jaune.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur-jaune" label=""><img src="/svg/coeur-jaune.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+      <gt-emoji name="coeur-jaune" label=""><img src="/svg/coeur-jaune.svg" alt="" width="300" height="300" loading="lazy" decoding="async"></gt-emoji>
+    </div>
+  </div>
   <div class="gt-bulle">
     <h3>Bonne fête !</h3>
-    <p>Un motif de cœurs en 180 pixels, et un message au milieu.</p>
+    <p>Un papier peint de cœurs, et un message au milieu.</p>
   </div>
 </section>
     </div>
     <details class="ex-code"><summary>Le code de cet exemple</summary>
       <p>HTML</p>
 <pre class="code"><button class="cp" type="button" data-js hidden>Copier</button><code>&lt;section class=&quot;gt-fond&quot;&gt;
+  &lt;div class=&quot;gt-motif&quot;&gt;
+    &lt;div&gt;
+      &lt;gt-emoji name=&quot;coeur&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+    &lt;/div&gt;
+    &lt;div&gt;
+      &lt;gt-emoji name=&quot;coeur-jaune&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur-jaune&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur-jaune&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur-jaune&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur-jaune&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur-jaune&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur-jaune&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur-jaune&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+    &lt;/div&gt;
+    &lt;div&gt;
+      &lt;gt-emoji name=&quot;coeur&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+    &lt;/div&gt;
+    &lt;div&gt;
+      &lt;gt-emoji name=&quot;coeur-jaune&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur-jaune&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur-jaune&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur-jaune&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur-jaune&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur-jaune&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur-jaune&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur-jaune&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+    &lt;/div&gt;
+    &lt;div&gt;
+      &lt;gt-emoji name=&quot;coeur&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+    &lt;/div&gt;
+    &lt;div&gt;
+      &lt;gt-emoji name=&quot;coeur-jaune&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur-jaune&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur-jaune&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur-jaune&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur-jaune&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur-jaune&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur-jaune&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+      &lt;gt-emoji name=&quot;coeur-jaune&quot; label=&quot;&quot;&gt;&lt;/gt-emoji&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
   &lt;div class=&quot;gt-bulle&quot;&gt;
     &lt;h3&gt;Bonne fête !&lt;/h3&gt;
-    &lt;p&gt;Un motif de cœurs en 180 pixels, et un message au milieu.&lt;/p&gt;
+    &lt;p&gt;Un papier peint de cœurs, et un message au milieu.&lt;/p&gt;
   &lt;/div&gt;
 &lt;/section&gt;</code></pre>
       <p>CSS</p>
 <pre class="code"><button class="cp" type="button" data-js hidden>Copier</button><code>.gt-fond {
+  position: relative;
+  overflow: hidden;
   display: grid;
   place-items: center;
   min-height: 420px;
   padding: 32px 16px;
   border: 6px solid #161616;
   border-radius: 32px;
-  background-color: #FF8FC7;
-  background-image: url(/svg/coeur.svg), url(/svg/coeur-jaune.svg);
-  background-size: 180px;
-  background-position: 0 0, 90px 90px;
+  background: #FF8FC7;
 }
+/* Le motif : des rangées de cœurs, une sur deux décalée d&#39;une demi-largeur */
+.gt-motif { position: absolute; top: -50px; left: -60px; }
+.gt-motif div { display: flex; }
+.gt-motif div + div { margin-top: -90px; }
+.gt-motif div:nth-child(even) { margin-left: 90px; }
+.gt-motif gt-emoji { --gt-size: 180px; flex: none; }
 .gt-bulle {
+  position: relative;
   background: #FFF6E8;
   color: #161616;
   border: 6px solid #161616;
   border-radius: 28px;
   padding: 24px 32px;
   text-align: center;
-  max-width: 420px;
+  max-width: 480px;
 }
 .gt-bulle h3 { font: 400 clamp(32px, 6vw, 56px)/1 &#39;Titan One&#39;, sans-serif; margin: 0 0 8px; }
 .gt-bulle p { margin: 0; font-size: 18px; }</code></pre>
@@ -491,7 +895,9 @@
       <li><b>Laisse-le dépasser.</b> Un emoji coupé par le bord paraît plus grand qu’un emoji entier : <code>overflow: hidden</code> sur le bloc et des marges négatives sur le dessin.</li>
       <li><b>Penche-le.</b> Une rotation de 8 à 20 degrés suffit à donner du mouvement.</li>
       <li><b>Un aplat derrière.</b> Le trait est noir : sur un fond sombre, pose le dessin sur un bloc de couleur, sinon son contour disparaît.</li>
-      <li><b>Un seul géant par bloc.</b> Le gros trait attire l’œil : deux dessins énormes côte à côte se battent.</li>
+      <li><b>Compose plutôt qu’aligner.</b> Pour plusieurs dessins, fais-les se chevaucher, avec des tailles très différentes (un grand, un moyen, un petit) et des angles opposés. Côte à côte et à la même taille, ils redeviennent des icônes.</li>
+      <li><b>Avec ou sans mouvement.</b> <code>tremble="oui"</code> (par défaut) donne le léger tremblé du feutre, <code>tremble="non"</code> un trait net, <code>tremble="anime"</code> un trait qui « bout » en continu. L’animation s’arrête toute seule si le visiteur a demandé moins d’animations ; garde-la pour un seul dessin à la fois, celui qu’on doit remarquer.</li>
+      <li><b>Sur fond blanc, rien à ajouter.</b> Le trait noir détache déjà le dessin : pas besoin de cadre ni d’ombre.</li>
       <li><b>Joue sur le trait.</b> L’attribut <code>trait</code> (5 à 12) épaissit ou affine le dessin ; en très grand, 6 ou 7 donne un air plus léger.</li>
       <li><b>Décoratif ou pas ?</b> <code>label=""</code> quand le dessin ne fait que décorer ; un vrai texte quand il porte le message.</li>
       <li><b>Sans le composant.</b> Les fichiers SVG marchent aussi en <code>&lt;img&gt;</code> ou en <code>background-image</code>, à n’importe quelle taille.</li>
