@@ -1,0 +1,5 @@
+# Gros Trait : tout est public, robots et assistants IA compris.
+User-agent: *
+Allow: /
+
+Sitemap: https://gros-trait.fr/sitemap.xml

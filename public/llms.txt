@@ -1,0 +1,32 @@
+# Gros Trait
+
+> Des emojis dessinés au gros trait noir, avec des aplats de couleur francs. Gratuits, en SVG, avec un composant <gt-emoji> sans dépendance.
+
+Gros Trait est une bibliothèque libre de 234 emojis dessinés à la main : un gros trait noir de 8 unités sur une grille de 100 × 100, cinq aplats de couleur (#FF5A3C, #FFC93C, #4FB3FF, #3DD68C, #FF8FC7), l’encre #161616 et un reflet blanc. Les dessins sont sous licence CC BY 4.0 (citer « Gros Trait (gros-trait.fr) »), le code sous licence MIT.
+
+## Utilisation
+
+- Composant web sans dépendance : `<script src="https://gros-trait.fr/gros-trait.js"></script>` puis `<gt-emoji name="chat"></gt-emoji>`. Attributs : `size` (pixels ou CSS), `trait` (5 à 12), `tremble` (oui, non, anime), `label` (texte lu, vide si décoratif).
+- Fichiers : `https://gros-trait.fr/svg/<nom>.svg` (avec tremblé), `https://gros-trait.fr/svg-net/<nom>.svg` (sans), `https://gros-trait.fr/sprite.svg` (sprite, identifiants `gt-<nom>`).
+- Pour les agents : [agents.json](https://gros-trait.fr/agents.json) — les 234 emojis avec nom, famille, mots-clés et adresses complètes de leurs fichiers ; mode d’emploi et exemples sur [la page dédiée](https://gros-trait.fr/agents/).
+- Catalogue JSON : [icons.json](https://gros-trait.fr/icons.json) — nom, famille, mots-clés, fond conseillé et chemins des fichiers.
+- Code source : [GitHub](https://github.com/MZA-code/gros-trait).
+
+## Familles
+
+- [Visages](https://gros-trait.fr/famille/visages/): Des têtes rondes et jaunes pour dire ce qu’on ressent : rire, colère, gêne, sommeil ou coup de chaud. (33 emojis)
+- [Cœurs & symboles](https://gros-trait.fr/famille/symboles/): Des cœurs de toutes les couleurs, des signes et des bulles pour ponctuer un message. (36 emojis)
+- [Nature & météo](https://gros-trait.fr/famille/nature/): Le soleil, la pluie, les plantes, les fleurs et les paysages, en aplats francs. (34 emojis)
+- [Animaux](https://gros-trait.fr/famille/animaux/): Des bêtes rondes et sympathiques, de la mer, de la ferme et de la forêt. (25 emojis)
+- [Nourriture](https://gros-trait.fr/famille/nourriture/): Fruits, légumes, gourmandises et plats à partager, dessinés au feutre. (27 emojis)
+- [Objets](https://gros-trait.fr/famille/objets/): Les objets du quotidien, de la clé au réveil, en gros trait noir. (34 emojis)
+- [Voyages & transports](https://gros-trait.fr/famille/voyages/): De quoi partir : voiture, vélo, avion, bateau, valise et boussole. (15 emojis)
+- [Sport & loisirs](https://gros-trait.fr/famille/loisirs/): Ballons, jeux, musique et fêtes, pour les moments de détente. (16 emojis)
+- [Étrange](https://gros-trait.fr/famille/etrange/): Fantômes, aliens, sorcières et autres créatures bizarres. (14 emojis)
+
+## Pages
+
+- [Catalogue complet pour les assistants](https://gros-trait.fr/llms-full.txt): la liste de tous les emojis, avec leurs mots-clés et leurs fichiers.
+- [Mentions légales](https://gros-trait.fr/mentions-legales/): éditeur, hébergeur, licences.
+- [Confidentialité](https://gros-trait.fr/confidentialite/): aucun cookie, aucune mesure d’audience.
+- [Accessibilité](https://gros-trait.fr/accessibilite/): déclaration de conformité au RGAA.

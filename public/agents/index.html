@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pour les agents IA — Gros Trait</title>
+<meta name="description" content="Récupérer les 234 emojis SVG de Gros Trait depuis un agent IA ou un script : adresses fixes, index agents.json, exemples curl, JavaScript et Python, licence CC BY 4.0.">
+<link rel="canonical" href="https://gros-trait.fr/agents/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gros Trait">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Pour les agents IA — Gros Trait">
+<meta property="og:description" content="Récupérer les 234 emojis SVG de Gros Trait depuis un agent IA ou un script : adresses fixes, index agents.json, exemples curl, JavaScript et Python, licence CC BY 4.0.">
+<meta property="og:url" content="https://gros-trait.fr/agents/">
+<meta property="og:image" content="https://gros-trait.fr/og/accueil.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFC93C">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/titan-one-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/rubik-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css?v=e53ccd4b74">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="Présentation pour les assistants IA">
+<link rel="alternate" type="application/json" href="/agents.json" title="Index des emojis pour les agents IA">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://gros-trait.fr/"},{"@type":"ListItem","position":2,"name":"Agents IA","item":"https://gros-trait.fr/agents/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Gros Trait — index des emojis SVG","description":"Les 234 emojis de Gros Trait : nom, famille, mots-clés en français et adresses des fichiers SVG, avec et sans tremblé.","url":"https://gros-trait.fr/agents/","inLanguage":"fr","isAccessibleForFree":true,"license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"Gros Trait","url":"https://gros-trait.fr/"},"keywords":["emoji","SVG","icônes","illustrations","gros trait"],"distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://gros-trait.fr/agents.json"},{"@type":"DataDownload","encodingFormat":"text/plain","contentUrl":"https://gros-trait.fr/llms-full.txt"},{"@type":"DataDownload","encodingFormat":"image/svg+xml","contentUrl":"https://gros-trait.fr/sprite.svg"}]}</script>
+<script src="/gros-trait.js?v=e53ccd4b74" defer></script>
+<script src="/site.js?v=e53ccd4b74" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="gt-ui" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="5"/></filter></svg>
+<header class="band top">
+  <div class="wrap top-in">
+  <a class="logo" href="/"><gt-emoji name="etoile" label=""><img src="/svg/etoile.svg" alt="" width="44" height="44" decoding="async"></gt-emoji><span class="disp">GROS TRAIT</span><span class="sr"> — accueil</span></a>
+  <nav aria-label="Menu principal"><ul><li><a href="/#emojis">Les emojis</a></li><li><a href="/#utiliser">Les utiliser</a></li><li><a href="/#licence">Licence</a></li><li><a href="/agents/" aria-current="page">Agents IA</a></li><li><a href="https://github.com/MZA-code/gros-trait">GitHub</a></li></ul></nav>
+  </div>
+</header>
+<main id="contenu" tabindex="-1">
+<div class="band"><div class="wrap prose">
+  <nav class="crumbs" aria-label="Fil d’Ariane"><ol><li><a href="/">Accueil</a></li><li aria-current="page">Agents IA</li></ol></nav>
+  <h1 class="disp page-title">Pour les agents IA</h1>
+  <p class="lead">Tout ce qu’il faut à un assistant ou à un script pour trouver un emoji et récupérer son SVG en une ou deux requêtes : des adresses qui ne changent pas, un index JSON et des exemples prêts à copier.</p>
+
+  <h2>En une ligne</h2>
+  <p>Chaque emoji a une adresse fixe, construite à partir de son nom (son <i>slug</i>, en minuscules, sans accents, avec des tirets) :</p>
+<pre class="code"><button class="cp" type="button" data-js hidden>Copier</button><code>https://gros-trait.fr/svg/{slug}.svg
+https://gros-trait.fr/svg-net/{slug}.svg</code></pre>
+  <p>La première adresse donne le dessin avec son léger tremblé, la seconde le même sans (pour l’impression ou les outils qui ignorent les filtres SVG).</p>
+  <p>Par exemple : <a href="/svg/chat.svg">https://gros-trait.fr/svg/chat.svg</a>. Les fichiers sont carrés (grille de 100 × 100, 100 px par défaut), sans police ni image externe, et l’en-tête <code>Access-Control-Allow-Origin: *</code> permet de les lire depuis n’importe quel site.</p>
+
+  <h2>Trouver le bon nom</h2>
+  <p><a href="/agents.json">agents.json</a> donne les 234 emojis en un seul fichier, avec pour chacun son nom, sa famille, ses mots-clés (en français) et les adresses complètes de ses fichiers et de sa page. Il rappelle aussi les modèles d’adresses et la licence.</p>
+<pre class="code"><button class="cp" type="button" data-js hidden>Copier</button><code>{
+  &quot;slug&quot;: &quot;chat&quot;,
+  &quot;nom&quot;: &quot;Chat&quot;,
+  &quot;famille&quot;: &quot;animaux&quot;,
+  &quot;motsCles&quot;: [&quot;chaton&quot;, &quot;miaou&quot;, &quot;animal&quot;, &quot;félin&quot;],
+  &quot;svg&quot;: &quot;https://gros-trait.fr/svg/chat.svg&quot;,
+  &quot;svgNet&quot;: &quot;https://gros-trait.fr/svg-net/chat.svg&quot;,
+  &quot;page&quot;: &quot;https://gros-trait.fr/emoji/chat/&quot;
+}</code></pre>
+  <p>Version texte, plus facile à lire pour un modèle : <a href="/llms-full.txt">llms-full.txt</a>. Présentation courte du site : <a href="/llms.txt">llms.txt</a>.</p>
+
+  <h2>Exemples</h2>
+  <p>En ligne de commande :</p>
+<pre class="code"><button class="cp" type="button" data-js hidden>Copier</button><code>curl -O https://gros-trait.fr/svg/fusee.svg
+
+# chercher un emoji par nom ou par mot-clé
+curl -s https://gros-trait.fr/agents.json | jq -r &#39;.emojis[] | select(.nom == &quot;Fusée&quot; or any(.motsCles[]; . == &quot;espace&quot;)) | .svg&#39;</code></pre>
+  <p>En JavaScript :</p>
+<pre class="code"><button class="cp" type="button" data-js hidden>Copier</button><code>const { emojis } = await (await fetch(&#39;https://gros-trait.fr/agents.json&#39;)).json();
+const trouve = (mot) =&gt; emojis.find((e) =&gt; e.nom.toLowerCase() === mot || e.motsCles.includes(mot));
+// trouve(&#39;pizza&#39;).svg → https://gros-trait.fr/svg/pizza.svg
+const svg = await (await fetch(trouve(&#39;pizza&#39;).svg)).text();</code></pre>
+  <p>En Python :</p>
+<pre class="code"><button class="cp" type="button" data-js hidden>Copier</button><code>import json, urllib.request
+index = json.load(urllib.request.urlopen(&quot;https://gros-trait.fr/agents.json&quot;))
+chat = next(e for e in index[&quot;emojis&quot;] if e[&quot;slug&quot;] == &quot;chat&quot;)
+svg = urllib.request.urlopen(chat[&quot;svg&quot;]).read().decode()</code></pre>
+
+  <h2>Une consigne à donner à ton assistant</h2>
+<pre class="code"><button class="cp" type="button" data-js hidden>Copier</button><code>Pour les icônes, utilise les emojis Gros Trait. Cherche le nom dans
+https://gros-trait.fr/agents.json (champs nom et motsCles, en français), puis
+prends le fichier https://gros-trait.fr/svg/{slug}.svg. Mets toujours un texte
+alternatif, et ajoute le crédit « Gros Trait (gros-trait.fr), CC BY 4.0 ».</code></pre>
+
+  <h2>Changer le trait ou animer</h2>
+  <p>Les fichiers sont dessinés au trait de 8. Pour une autre épaisseur (de 3 à 14), utilise la bibliothèque <a href="/gros-trait.js">gros-trait.js</a> : dans une page avec le composant <code>&lt;gt-emoji name="chat" trait="11" tremble="anime"&gt;</code>, ou avec Node.js :</p>
+<pre class="code"><button class="cp" type="button" data-js hidden>Copier</button><code>// node --input-type=commonjs
+const GrosTrait = require(&#39;./gros-trait.js&#39;);
+GrosTrait.toSvg(&#39;chat&#39;, { trait: 11, tremble: false, size: 256 });</code></pre>
+
+  <h2>Licence et crédit</h2>
+  <p>Les dessins sont sous licence <a href="https://creativecommons.org/licenses/by/4.0/deed.fr">CC BY 4.0</a> : utilisation libre, même commerciale, à condition de citer « Gros Trait (gros-trait.fr), CC BY 4.0 ». Le code est sous licence MIT. Rien n’est limité ni suivi : pas de clé, pas de compte, pas de cookie.</p>
+</div></div>
+</main>
+<footer class="band">
+  <div class="wrap cols">
+    <div><p><b>Gros Trait</b> — 234 emojis dessinés au gros trait, en SVG. Dessins sous licence CC BY 4.0, code sous licence MIT.</p></div>
+    <nav aria-labelledby="pf-familles"><h2 id="pf-familles">Les familles</h2><ul><li><a href="/famille/visages/">Visages</a></li><li><a href="/famille/symboles/">Cœurs &amp; symboles</a></li><li><a href="/famille/nature/">Nature &amp; météo</a></li><li><a href="/famille/animaux/">Animaux</a></li><li><a href="/famille/nourriture/">Nourriture</a></li><li><a href="/famille/objets/">Objets</a></li><li><a href="/famille/voyages/">Voyages &amp; transports</a></li><li><a href="/famille/loisirs/">Sport &amp; loisirs</a></li><li><a href="/famille/etrange/">Étrange</a></li></ul></nav>
+    <nav aria-labelledby="pf-infos"><h2 id="pf-infos">Informations</h2><ul>
+      <li><a href="/agents/">Pour les agents IA</a></li>
+      <li><a href="/mentions-legales/">Mentions légales</a></li>
+      <li><a href="/confidentialite/">Confidentialité</a></li>
+      <li><a href="/accessibilite/">Accessibilité : partiellement conforme</a></li>
+      <li><a href="https://github.com/MZA-code/gros-trait">Code source sur GitHub</a></li>
+    </ul></nav>
+  </div>
+</footer>
+</body>
+</html>
