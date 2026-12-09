@@ -1,0 +1,122 @@
+/* Gros Trait — feuille de style du site vitrine.
+   VOICE joyeux, franc, sans chichi
+   IDEA une planche de dessins au feutre agrandis jusqu'à déborder
+   COLOUR fond papier, encre noire, 5 aplats vifs ; la nuit, fond encre et trait clair
+   TYPE Titan One détouré pour les titres, Rubik pour le texte */
+
+@font-face{font-family:'Titan One';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/titan-one-400.woff2) format('woff2')}
+@font-face{font-family:Rubik;font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/rubik-400.woff2) format('woff2')}
+@font-face{font-family:Rubik;font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/rubik-500.woff2) format('woff2')}
+@font-face{font-family:Rubik;font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/rubik-700.woff2) format('woff2')}
+
+:root{color-scheme:light dark;--bg:light-dark(#FFF6E8,#1B1A18);--ink:light-dark(#161616,#FFF6E8);--card:light-dark(#FFFFFF,#2A2826);--soft:light-dark(#4F4B45,#D2CBBF);--line:light-dark(#161616,#FFF6E8);--link:light-dark(#A3260F,#FF9C85);--stroke:light-dark(#161616,#FFF6E8)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--link);text-underline-offset:.18em}
+a:hover{text-decoration-thickness:3px}
+img{max-width:100%;height:auto}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.disp{font-family:'Titan One',Rubik,sans-serif;font-weight:400;line-height:1.08;text-wrap:balance}
+.drawn{position:relative;isolation:isolate}
+.drawn::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--c,var(--card));border:var(--bw,6px) solid var(--line);border-radius:var(--r,26px);filter:url(#gt-ui)}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:4px dashed var(--ink);outline-offset:4px}
+.sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:absolute;left:12px;top:-100px;z-index:10;background:#FFC93C;color:#161616;font-weight:700;padding:12px 18px;border:4px solid #161616;border-radius:999px}
+.skip:focus{top:12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+gt-emoji{display:inline-block;width:var(--gt-size,1.25em);height:var(--gt-size,1.25em);vertical-align:-.25em;line-height:0}
+gt-emoji>img{width:100%;height:100%}
+
+/* En-tête */
+.top{padding-bottom:0}
+.top-in{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.logo gt-emoji{--gt-size:44px}
+.logo span{font-size:28px;color:#FF5A3C;-webkit-text-stroke:.22em var(--stroke);paint-order:stroke fill}
+.top nav ul{display:flex;flex-wrap:wrap;gap:4px;list-style:none;margin:0;padding:0}
+.top nav a{display:block;color:var(--ink);font-weight:700;text-decoration:none;padding:10px 14px;border-radius:999px}
+.top nav a:hover,.top nav a[aria-current]{background:var(--card)}
+
+/* Accueil */
+.hero h1{margin:0;font-size:clamp(44px,7.4vw,104px);color:#FFC93C;-webkit-text-stroke:.13em var(--stroke);paint-order:stroke fill;letter-spacing:.01em}
+.hero p{margin:18px 0 0;max-width:640px;font-size:20px;font-weight:500}
+.stage{--c:#4FB3FF;--bw:12px;--r:44px;margin-top:36px;height:clamp(240px,34vw,420px);overflow:hidden}
+.stage .in{position:absolute;inset:12px;border-radius:32px;overflow:hidden}
+.stage gt-emoji{position:absolute;--gt-size:var(--s)}
+
+.bar{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.search{--c:var(--card);flex:1 1 280px;display:flex;align-items:center;gap:10px;padding:6px 18px}
+.search input{flex:1;border:0;background:transparent;font-size:18px;padding:10px 0;outline:none}
+.search:focus-within{outline:4px dashed var(--ink);outline-offset:4px;border-radius:26px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:18px 0 0;padding:0}
+.chip{--c:var(--card);display:block;padding:12px 18px;font-weight:700;--r:999px;--bw:5px;color:var(--ink);text-decoration:none}
+.chip[aria-current]{--c:#FFC93C;color:#161616}
+.chip small{font-weight:500;margin-left:4px}
+.opts{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-top:18px;font-weight:500}
+.opts label{display:flex;align-items:center;gap:10px}
+.opts input[type=range]{width:150px;accent-color:#FF5A3C;height:44px}
+.seg{display:flex;gap:6px}
+.seg button{border:3px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;font-weight:700;cursor:pointer;min-height:44px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:16px;margin:28px 0 0;padding:0;list-style:none}
+.tile{display:flex;flex-direction:column;align-items:center;gap:8px;padding:18px 8px 14px;color:#161616;font-weight:700;font-size:15px;text-align:center;text-decoration:none;--r:28px;transition:transform .12s ease}
+.tile:hover{transform:rotate(-3deg) scale(1.05)}
+.tile gt-emoji{--gt-size:76px}
+.empty{margin-top:28px;font-size:18px}
+[hidden]{display:none!important}
+
+/* Sections */
+h2.sec{margin:0;font-size:clamp(28px,4.4vw,52px);hyphens:auto;overflow-wrap:break-word;color:#FF8FC7;-webkit-text-stroke:.2em var(--stroke);paint-order:stroke fill}
+.lead{font-size:19px;font-weight:500;max-width:720px}
+.use{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px;margin-top:28px}
+.card{padding:26px}
+.card h3{margin:0 0 8px;font-size:26px}
+.card p{margin:0 0 14px}
+.code{background:#161616;color:#FFF6E8;border-radius:18px;padding:14px 16px;margin:0;font:500 15px/1.5 ui-monospace,Menlo,Consolas,monospace;position:relative}
+.code code{display:block;padding-right:84px}
+.cp{position:absolute;top:8px;right:8px;border:2px solid #FFF6E8;background:#161616;color:#FFF6E8;border-radius:999px;padding:6px 12px;font:700 13px Rubik,sans-serif;cursor:pointer;min-height:32px}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin-top:28px}
+.rule{padding:22px}
+.rule b{display:block;font-family:'Titan One',sans-serif;font-weight:400;font-size:22px;margin-bottom:6px}
+.dots{display:flex;gap:6px;margin-top:8px}.dots i{width:24px;height:24px;border-radius:50%;border:3px solid #161616}
+
+/* Fil d'Ariane */
+.crumbs ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0;font-weight:500}
+.crumbs li+li::before{content:"›";margin-right:6px}
+.crumbs [aria-current]{font-weight:700}
+
+/* Pages famille et emoji */
+.page-title{margin:14px 0 0;font-size:clamp(26px,8vw,76px);hyphens:auto;overflow-wrap:break-word;color:#FFC93C;-webkit-text-stroke:.14em var(--stroke);paint-order:stroke fill}
+.fiche{display:flex;flex-wrap:wrap;gap:32px;margin-top:28px}
+.big{--bw:10px;--r:40px;flex:0 1 380px;align-self:flex-start;aspect-ratio:1;display:grid;place-items:center}
+.big gt-emoji{--gt-size:78%}
+.info{flex:1 1 360px;display:flex;flex-direction:column;gap:18px}
+.info p{margin:0}
+.sizes{display:flex;gap:22px;align-items:flex-end;flex-wrap:wrap;align-self:flex-start;padding:16px 22px;color:#161616;--bw:5px;--r:22px}
+.sizes div{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:14px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.tags li{border:3px solid var(--line);border-radius:999px;padding:4px 12px;font-weight:500}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.btn{--c:#FFC93C;display:inline-flex;align-items:center;padding:14px 20px;font-weight:700;color:#161616;--r:999px;--bw:5px;min-height:44px;text-decoration:none;border:0;background:none;cursor:pointer}
+.btn.alt{--c:var(--card);color:var(--ink)}
+.msg{min-height:1.5em;font-weight:500;margin:0}
+
+/* Pages d'information */
+.prose{max-width:760px}
+.prose h2{font-family:'Titan One',Rubik,sans-serif;font-weight:400;font-size:28px;margin:36px 0 10px}
+.prose p,.prose li{font-size:17px}
+.prose ul{padding-left:1.2em}
+.maj{color:var(--soft);font-weight:500}
+
+/* Pied de page */
+footer{border-top:6px solid var(--line)}
+footer .cols{display:flex;flex-wrap:wrap;gap:24px 48px;justify-content:space-between}
+footer h2{font-size:16px;margin:0 0 8px}
+footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+footer a{color:var(--ink)}
+footer p{margin:0;max-width:420px}

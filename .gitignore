@@ -1,0 +1,13 @@
+# Dépendances et site construit (publié par GitHub dans la branche production)
+node_modules/
+dist/
+
+# Planches et captures de contrôle (npm run planche, npm run a11y -- --captures)
+planches/
+
+# Divers
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*

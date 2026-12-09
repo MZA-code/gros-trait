@@ -1,0 +1,5 @@
+# Fins de ligne LF partout : les fichiers générés (gros-trait.js, svg/, icons.json…) sont écrits en LF
+# et la CI vérifie qu'ils ne changent pas.
+* text=auto eol=lf
+*.png binary
+*.woff2 binary

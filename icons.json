@@ -1,0 +1,3512 @@
+[
+  {
+    "slug": "sourire",
+    "nom": "Sourire",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "content",
+      "heureux",
+      "smiley",
+      "joie"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/sourire.svg",
+    "fichierNet": "svg-net/sourire.svg"
+  },
+  {
+    "slug": "rire",
+    "nom": "Rire",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "joie",
+      "heureux",
+      "rigoler",
+      "haha"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/rire.svg",
+    "fichierNet": "svg-net/rire.svg"
+  },
+  {
+    "slug": "mdr",
+    "nom": "Mort de rire",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "rire",
+      "larmes de joie",
+      "lol",
+      "hilarant"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/mdr.svg",
+    "fichierNet": "svg-net/mdr.svg"
+  },
+  {
+    "slug": "clin-doeil",
+    "nom": "Clin d'œil",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "complice",
+      "blague",
+      "coquin",
+      "wink"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/clin-doeil.svg",
+    "fichierNet": "svg-net/clin-doeil.svg"
+  },
+  {
+    "slug": "amoureux",
+    "nom": "Amoureux",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "amour",
+      "coeur",
+      "love",
+      "craquer"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/amoureux.svg",
+    "fichierNet": "svg-net/amoureux.svg"
+  },
+  {
+    "slug": "bisou",
+    "nom": "Bisou",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "baiser",
+      "amour",
+      "bisous",
+      "smack"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/bisou.svg",
+    "fichierNet": "svg-net/bisou.svg"
+  },
+  {
+    "slug": "langue",
+    "nom": "Langue",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "taquin",
+      "blague",
+      "grimace",
+      "mdr"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/langue.svg",
+    "fichierNet": "svg-net/langue.svg"
+  },
+  {
+    "slug": "cool",
+    "nom": "Cool",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "lunettes de soleil",
+      "classe",
+      "détendu",
+      "stylé"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/cool.svg",
+    "fichierNet": "svg-net/cool.svg"
+  },
+  {
+    "slug": "etoiles",
+    "nom": "Étoiles plein les yeux",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "émerveillé",
+      "star",
+      "waouh",
+      "fan"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/etoiles.svg",
+    "fichierNet": "svg-net/etoiles.svg"
+  },
+  {
+    "slug": "gene",
+    "nom": "Gêné",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "timide",
+      "rougir",
+      "embarras",
+      "mignon"
+    ],
+    "fond": "#FF5A3C",
+    "fichier": "svg/gene.svg",
+    "fichierNet": "svg-net/gene.svg"
+  },
+  {
+    "slug": "neutre",
+    "nom": "Neutre",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "bof",
+      "sans avis",
+      "indifférent",
+      "blasé"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/neutre.svg",
+    "fichierNet": "svg-net/neutre.svg"
+  },
+  {
+    "slug": "triste",
+    "nom": "Triste",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "déçu",
+      "chagrin",
+      "pas content",
+      "moue"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/triste.svg",
+    "fichierNet": "svg-net/triste.svg"
+  },
+  {
+    "slug": "larme",
+    "nom": "Larme",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "triste",
+      "pleurer",
+      "émotion",
+      "chagrin"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/larme.svg",
+    "fichierNet": "svg-net/larme.svg"
+  },
+  {
+    "slug": "choque",
+    "nom": "Choqué",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "surpris",
+      "oh",
+      "stupeur",
+      "bouche bée"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/choque.svg",
+    "fichierNet": "svg-net/choque.svg"
+  },
+  {
+    "slug": "colere",
+    "nom": "En colère",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "fâché",
+      "énervé",
+      "rage",
+      "furieux"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/colere.svg",
+    "fichierNet": "svg-net/colere.svg"
+  },
+  {
+    "slug": "endormi",
+    "nom": "Endormi",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "dodo",
+      "sommeil",
+      "fatigue",
+      "sieste"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/endormi.svg",
+    "fichierNet": "svg-net/endormi.svg"
+  },
+  {
+    "slug": "malade",
+    "nom": "Malade",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "nausée",
+      "beurk",
+      "vert",
+      "écœuré"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/malade.svg",
+    "fichierNet": "svg-net/malade.svg"
+  },
+  {
+    "slug": "ko",
+    "nom": "K.-O.",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "assommé",
+      "épuisé",
+      "mort",
+      "hors service"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/ko.svg",
+    "fichierNet": "svg-net/ko.svg"
+  },
+  {
+    "slug": "diable",
+    "nom": "Diable",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "coquin",
+      "méchant",
+      "cornes",
+      "malin"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/diable.svg",
+    "fichierNet": "svg-net/diable.svg"
+  },
+  {
+    "slug": "ange",
+    "nom": "Ange",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "auréole",
+      "sage",
+      "innocent",
+      "gentil"
+    ],
+    "fond": "#FF5A3C",
+    "fichier": "svg/ange.svg",
+    "fichierNet": "svg-net/ange.svg"
+  },
+  {
+    "slug": "sueur",
+    "nom": "Sueur froide",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "stress",
+      "inquiet",
+      "ouf",
+      "transpirer"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/sueur.svg",
+    "fichierNet": "svg-net/sueur.svg"
+  },
+  {
+    "slug": "pleure",
+    "nom": "Pleure à chaudes larmes",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "sanglots",
+      "triste",
+      "chagrin",
+      "ouin"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/pleure.svg",
+    "fichierNet": "svg-net/pleure.svg"
+  },
+  {
+    "slug": "etourdi",
+    "nom": "Étourdi",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "vertige",
+      "tourner",
+      "sonné",
+      "perdu"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/etourdi.svg",
+    "fichierNet": "svg-net/etourdi.svg"
+  },
+  {
+    "slug": "sans-voix",
+    "nom": "Sans voix",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "muet",
+      "sans bouche",
+      "rien à dire",
+      "silence"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/sans-voix.svg",
+    "fichierNet": "svg-net/sans-voix.svg"
+  },
+  {
+    "slug": "chaud",
+    "nom": "Coup de chaud",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "canicule",
+      "chaleur",
+      "transpirer",
+      "épuisé"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/chaud.svg",
+    "fichierNet": "svg-net/chaud.svg"
+  },
+  {
+    "slug": "froid",
+    "nom": "Gelé",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "froid",
+      "hiver",
+      "grelotter",
+      "glacé"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/froid.svg",
+    "fichierNet": "svg-net/froid.svg"
+  },
+  {
+    "slug": "intello",
+    "nom": "Intello",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "lunettes",
+      "geek",
+      "premier de la classe",
+      "nerd"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/intello.svg",
+    "fichierNet": "svg-net/intello.svg"
+  },
+  {
+    "slug": "fete",
+    "nom": "Fête",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "anniversaire",
+      "cotillons",
+      "chapeau pointu",
+      "youpi"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/fete.svg",
+    "fichierNet": "svg-net/fete.svg"
+  },
+  {
+    "slug": "masque",
+    "nom": "Masque",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "malade",
+      "protection",
+      "virus",
+      "hôpital"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/masque.svg",
+    "fichierNet": "svg-net/masque.svg"
+  },
+  {
+    "slug": "grimace",
+    "nom": "Grimace",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "oups",
+      "malaise",
+      "dents serrées",
+      "aïe"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/grimace.svg",
+    "fichierNet": "svg-net/grimace.svg"
+  },
+  {
+    "slug": "sceptique",
+    "nom": "Sceptique",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "doute",
+      "sourcil levé",
+      "mouais",
+      "méfiant"
+    ],
+    "fond": "#FF5A3C",
+    "fichier": "svg/sceptique.svg",
+    "fichierNet": "svg-net/sceptique.svg"
+  },
+  {
+    "slug": "zen",
+    "nom": "Zen",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "calme",
+      "serein",
+      "méditation",
+      "détendu"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/zen.svg",
+    "fichierNet": "svg-net/zen.svg"
+  },
+  {
+    "slug": "miam",
+    "nom": "Miam",
+    "categorie": "visages",
+    "categorieNom": "Visages",
+    "motsCles": [
+      "délicieux",
+      "gourmand",
+      "faim",
+      "bon appétit"
+    ],
+    "fond": "#FF5A3C",
+    "fichier": "svg/miam.svg",
+    "fichierNet": "svg-net/miam.svg"
+  },
+  {
+    "slug": "coeur",
+    "nom": "Cœur",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "amour",
+      "love",
+      "rouge",
+      "passion"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/coeur.svg",
+    "fichierNet": "svg-net/coeur.svg"
+  },
+  {
+    "slug": "coeur-rose",
+    "nom": "Cœur rose",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "amour",
+      "tendresse",
+      "mignon",
+      "love"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/coeur-rose.svg",
+    "fichierNet": "svg-net/coeur-rose.svg"
+  },
+  {
+    "slug": "coeur-jaune",
+    "nom": "Cœur jaune",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "amitié",
+      "soleil",
+      "joie",
+      "love"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/coeur-jaune.svg",
+    "fichierNet": "svg-net/coeur-jaune.svg"
+  },
+  {
+    "slug": "coeur-vert",
+    "nom": "Cœur vert",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "nature",
+      "écologie",
+      "amour",
+      "love"
+    ],
+    "fond": "#FF5A3C",
+    "fichier": "svg/coeur-vert.svg",
+    "fichierNet": "svg-net/coeur-vert.svg"
+  },
+  {
+    "slug": "coeur-bleu",
+    "nom": "Cœur bleu",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "confiance",
+      "calme",
+      "amour",
+      "love"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/coeur-bleu.svg",
+    "fichierNet": "svg-net/coeur-bleu.svg"
+  },
+  {
+    "slug": "coeur-brise",
+    "nom": "Cœur brisé",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "rupture",
+      "chagrin",
+      "peine de cœur",
+      "triste"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/coeur-brise.svg",
+    "fichierNet": "svg-net/coeur-brise.svg"
+  },
+  {
+    "slug": "deux-coeurs",
+    "nom": "Deux cœurs",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "amour",
+      "couple",
+      "love",
+      "tendresse"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/deux-coeurs.svg",
+    "fichierNet": "svg-net/deux-coeurs.svg"
+  },
+  {
+    "slug": "etoile",
+    "nom": "Étoile",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "favori",
+      "star",
+      "note",
+      "brillant"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/etoile.svg",
+    "fichierNet": "svg-net/etoile.svg"
+  },
+  {
+    "slug": "etincelles",
+    "nom": "Étincelles",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "magie",
+      "brillant",
+      "nouveau",
+      "paillettes"
+    ],
+    "fond": "#FF5A3C",
+    "fichier": "svg/etincelles.svg",
+    "fichierNet": "svg-net/etincelles.svg"
+  },
+  {
+    "slug": "eclair",
+    "nom": "Éclair",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "énergie",
+      "rapide",
+      "orage",
+      "électricité"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/eclair.svg",
+    "fichierNet": "svg-net/eclair.svg"
+  },
+  {
+    "slug": "flamme",
+    "nom": "Flamme",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "feu",
+      "chaud",
+      "tendance",
+      "hot"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/flamme.svg",
+    "fichierNet": "svg-net/flamme.svg"
+  },
+  {
+    "slug": "boum",
+    "nom": "Boum",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "explosion",
+      "choc",
+      "bang",
+      "collision"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/boum.svg",
+    "fichierNet": "svg-net/boum.svg"
+  },
+  {
+    "slug": "bulle",
+    "nom": "Bulle",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "message",
+      "discussion",
+      "parler",
+      "chat"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/bulle.svg",
+    "fichierNet": "svg-net/bulle.svg"
+  },
+  {
+    "slug": "exclamation",
+    "nom": "Exclamation",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "attention",
+      "important",
+      "alerte",
+      "point"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/exclamation.svg",
+    "fichierNet": "svg-net/exclamation.svg"
+  },
+  {
+    "slug": "question",
+    "nom": "Question",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "interrogation",
+      "aide",
+      "pourquoi",
+      "point"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/question.svg",
+    "fichierNet": "svg-net/question.svg"
+  },
+  {
+    "slug": "musique",
+    "nom": "Musique",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "note",
+      "chanson",
+      "mélodie",
+      "son"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/musique.svg",
+    "fichierNet": "svg-net/musique.svg"
+  },
+  {
+    "slug": "valide",
+    "nom": "Validé",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "ok",
+      "coche",
+      "oui",
+      "terminé"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/valide.svg",
+    "fichierNet": "svg-net/valide.svg"
+  },
+  {
+    "slug": "erreur",
+    "nom": "Erreur",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "non",
+      "croix",
+      "faux",
+      "annuler"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/erreur.svg",
+    "fichierNet": "svg-net/erreur.svg"
+  },
+  {
+    "slug": "zzz",
+    "nom": "Zzz",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "dormir",
+      "sommeil",
+      "ennui",
+      "dodo"
+    ],
+    "fond": "#FF5A3C",
+    "fichier": "svg/zzz.svg",
+    "fichierNet": "svg-net/zzz.svg"
+  },
+  {
+    "slug": "cible",
+    "nom": "Cible",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "objectif",
+      "but",
+      "viser",
+      "mille"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/cible.svg",
+    "fichierNet": "svg-net/cible.svg"
+  },
+  {
+    "slug": "attention",
+    "nom": "Attention",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "danger",
+      "avertissement",
+      "prudence",
+      "alerte"
+    ],
+    "fond": "#FF5A3C",
+    "fichier": "svg/attention.svg",
+    "fichierNet": "svg-net/attention.svg"
+  },
+  {
+    "slug": "info",
+    "nom": "Info",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "information",
+      "aide",
+      "à savoir",
+      "renseignement"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/info.svg",
+    "fichierNet": "svg-net/info.svg"
+  },
+  {
+    "slug": "interdit",
+    "nom": "Interdit",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "défendu",
+      "non",
+      "stop",
+      "pas le droit"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/interdit.svg",
+    "fichierNet": "svg-net/interdit.svg"
+  },
+  {
+    "slug": "paix",
+    "nom": "Paix",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "peace",
+      "hippie",
+      "non-violence",
+      "symbole"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/paix.svg",
+    "fichierNet": "svg-net/paix.svg"
+  },
+  {
+    "slug": "yin-yang",
+    "nom": "Yin et yang",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "équilibre",
+      "zen",
+      "tao",
+      "harmonie"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/yin-yang.svg",
+    "fichierNet": "svg-net/yin-yang.svg"
+  },
+  {
+    "slug": "infini",
+    "nom": "Infini",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "toujours",
+      "éternel",
+      "sans fin",
+      "math"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/infini.svg",
+    "fichierNet": "svg-net/infini.svg"
+  },
+  {
+    "slug": "fleche",
+    "nom": "Flèche",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "direction",
+      "suivant",
+      "droite",
+      "aller"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/fleche.svg",
+    "fichierNet": "svg-net/fleche.svg"
+  },
+  {
+    "slug": "recharger",
+    "nom": "Recharger",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "actualiser",
+      "boucle",
+      "recommencer",
+      "synchroniser"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/recharger.svg",
+    "fichierNet": "svg-net/recharger.svg"
+  },
+  {
+    "slug": "pouce-haut",
+    "nom": "Pouce levé",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "j’aime",
+      "ok",
+      "bravo",
+      "like"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/pouce-haut.svg",
+    "fichierNet": "svg-net/pouce-haut.svg"
+  },
+  {
+    "slug": "pouce-bas",
+    "nom": "Pouce baissé",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "bof",
+      "non",
+      "je n’aime pas",
+      "dislike"
+    ],
+    "fond": "#FF5A3C",
+    "fichier": "svg/pouce-bas.svg",
+    "fichierNet": "svg-net/pouce-bas.svg"
+  },
+  {
+    "slug": "cent",
+    "nom": "Cent pour cent",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "100",
+      "parfait",
+      "top",
+      "score"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/cent.svg",
+    "fichierNet": "svg-net/cent.svg"
+  },
+  {
+    "slug": "bulle-pensee",
+    "nom": "Bulle de pensée",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "penser",
+      "rêver",
+      "idée",
+      "réflexion"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/bulle-pensee.svg",
+    "fichierNet": "svg-net/bulle-pensee.svg"
+  },
+  {
+    "slug": "coeur-noir",
+    "nom": "Cœur noir",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "amour",
+      "gothique",
+      "sombre",
+      "love"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/coeur-noir.svg",
+    "fichierNet": "svg-net/coeur-noir.svg"
+  },
+  {
+    "slug": "coeur-blanc",
+    "nom": "Cœur blanc",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "amour",
+      "pureté",
+      "tendresse",
+      "love"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/coeur-blanc.svg",
+    "fichierNet": "svg-net/coeur-blanc.svg"
+  },
+  {
+    "slug": "coeur-fleche",
+    "nom": "Cœur et flèche",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "cupidon",
+      "saint-valentin",
+      "amour",
+      "coup de foudre"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/coeur-fleche.svg",
+    "fichierNet": "svg-net/coeur-fleche.svg"
+  },
+  {
+    "slug": "plus",
+    "nom": "Plus",
+    "categorie": "symboles",
+    "categorieNom": "Cœurs & symboles",
+    "motsCles": [
+      "ajouter",
+      "nouveau",
+      "positif",
+      "addition"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/plus.svg",
+    "fichierNet": "svg-net/plus.svg"
+  },
+  {
+    "slug": "soleil",
+    "nom": "Soleil",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "beau temps",
+      "été",
+      "chaud",
+      "météo"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/soleil.svg",
+    "fichierNet": "svg-net/soleil.svg"
+  },
+  {
+    "slug": "lune",
+    "nom": "Lune",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "nuit",
+      "croissant",
+      "dormir",
+      "ciel"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/lune.svg",
+    "fichierNet": "svg-net/lune.svg"
+  },
+  {
+    "slug": "nuage",
+    "nom": "Nuage",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "ciel",
+      "gris",
+      "météo",
+      "couvert"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/nuage.svg",
+    "fichierNet": "svg-net/nuage.svg"
+  },
+  {
+    "slug": "pluie",
+    "nom": "Pluie",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "averse",
+      "mauvais temps",
+      "météo",
+      "gouttes"
+    ],
+    "fond": "#FF5A3C",
+    "fichier": "svg/pluie.svg",
+    "fichierNet": "svg-net/pluie.svg"
+  },
+  {
+    "slug": "orage",
+    "nom": "Orage",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "éclair",
+      "tonnerre",
+      "météo",
+      "tempête"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/orage.svg",
+    "fichierNet": "svg-net/orage.svg"
+  },
+  {
+    "slug": "flocon",
+    "nom": "Flocon",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "neige",
+      "hiver",
+      "froid",
+      "noël"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/flocon.svg",
+    "fichierNet": "svg-net/flocon.svg"
+  },
+  {
+    "slug": "arc-en-ciel",
+    "nom": "Arc-en-ciel",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "couleurs",
+      "pluie",
+      "fierté",
+      "ciel"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/arc-en-ciel.svg",
+    "fichierNet": "svg-net/arc-en-ciel.svg"
+  },
+  {
+    "slug": "goutte",
+    "nom": "Goutte",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "eau",
+      "liquide",
+      "pluie",
+      "humide"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/goutte.svg",
+    "fichierNet": "svg-net/goutte.svg"
+  },
+  {
+    "slug": "fleur",
+    "nom": "Fleur",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "marguerite",
+      "printemps",
+      "jardin",
+      "pétales"
+    ],
+    "fond": "#FF5A3C",
+    "fichier": "svg/fleur.svg",
+    "fichierNet": "svg-net/fleur.svg"
+  },
+  {
+    "slug": "tulipe",
+    "nom": "Tulipe",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "fleur",
+      "printemps",
+      "jardin",
+      "bouquet"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/tulipe.svg",
+    "fichierNet": "svg-net/tulipe.svg"
+  },
+  {
+    "slug": "feuille",
+    "nom": "Feuille",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "plante",
+      "nature",
+      "vert",
+      "écologie"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/feuille.svg",
+    "fichierNet": "svg-net/feuille.svg"
+  },
+  {
+    "slug": "sapin",
+    "nom": "Sapin",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "arbre",
+      "noël",
+      "forêt",
+      "conifère"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/sapin.svg",
+    "fichierNet": "svg-net/sapin.svg"
+  },
+  {
+    "slug": "palmier",
+    "nom": "Palmier",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "plage",
+      "vacances",
+      "île",
+      "tropiques"
+    ],
+    "fond": "#FF5A3C",
+    "fichier": "svg/palmier.svg",
+    "fichierNet": "svg-net/palmier.svg"
+  },
+  {
+    "slug": "cactus",
+    "nom": "Cactus",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "désert",
+      "plante",
+      "piquant",
+      "sec"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/cactus.svg",
+    "fichierNet": "svg-net/cactus.svg"
+  },
+  {
+    "slug": "champignon",
+    "nom": "Champignon",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "forêt",
+      "automne",
+      "amanite",
+      "cueillette"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/champignon.svg",
+    "fichierNet": "svg-net/champignon.svg"
+  },
+  {
+    "slug": "trefle",
+    "nom": "Trèfle",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "chance",
+      "irlande",
+      "porte-bonheur",
+      "vert"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/trefle.svg",
+    "fichierNet": "svg-net/trefle.svg"
+  },
+  {
+    "slug": "planete",
+    "nom": "Planète",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "saturne",
+      "espace",
+      "anneaux",
+      "astronomie"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/planete.svg",
+    "fichierNet": "svg-net/planete.svg"
+  },
+  {
+    "slug": "etoile-filante",
+    "nom": "Étoile filante",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "vœu",
+      "souhait",
+      "ciel",
+      "magie"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/etoile-filante.svg",
+    "fichierNet": "svg-net/etoile-filante.svg"
+  },
+  {
+    "slug": "vague",
+    "nom": "Vague",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "mer",
+      "océan",
+      "surf",
+      "eau"
+    ],
+    "fond": "#FF5A3C",
+    "fichier": "svg/vague.svg",
+    "fichierNet": "svg-net/vague.svg"
+  },
+  {
+    "slug": "montagne",
+    "nom": "Montagne",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "sommet",
+      "randonnée",
+      "neige",
+      "alpes"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/montagne.svg",
+    "fichierNet": "svg-net/montagne.svg"
+  },
+  {
+    "slug": "volcan",
+    "nom": "Volcan",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "éruption",
+      "lave",
+      "fumée",
+      "montagne"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/volcan.svg",
+    "fichierNet": "svg-net/volcan.svg"
+  },
+  {
+    "slug": "soleil-nuage",
+    "nom": "Soleil et nuage",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "éclaircie",
+      "nuageux",
+      "météo",
+      "printemps"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/soleil-nuage.svg",
+    "fichierNet": "svg-net/soleil-nuage.svg"
+  },
+  {
+    "slug": "tornade",
+    "nom": "Tornade",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "tempête",
+      "cyclone",
+      "vent",
+      "météo"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/tornade.svg",
+    "fichierNet": "svg-net/tornade.svg"
+  },
+  {
+    "slug": "vent",
+    "nom": "Vent",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "souffle",
+      "bourrasque",
+      "météo",
+      "air"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/vent.svg",
+    "fichierNet": "svg-net/vent.svg"
+  },
+  {
+    "slug": "thermometre",
+    "nom": "Thermomètre",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "température",
+      "chaleur",
+      "fièvre",
+      "météo"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/thermometre.svg",
+    "fichierNet": "svg-net/thermometre.svg"
+  },
+  {
+    "slug": "terre",
+    "nom": "Terre",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "planète",
+      "monde",
+      "globe",
+      "écologie"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/terre.svg",
+    "fichierNet": "svg-net/terre.svg"
+  },
+  {
+    "slug": "arbre",
+    "nom": "Arbre",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "forêt",
+      "nature",
+      "pommier",
+      "jardin"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/arbre.svg",
+    "fichierNet": "svg-net/arbre.svg"
+  },
+  {
+    "slug": "tournesol",
+    "nom": "Tournesol",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "fleur",
+      "été",
+      "soleil",
+      "champ"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/tournesol.svg",
+    "fichierNet": "svg-net/tournesol.svg"
+  },
+  {
+    "slug": "rose",
+    "nom": "Rose",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "fleur",
+      "amour",
+      "saint-valentin",
+      "bouquet"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/rose.svg",
+    "fichierNet": "svg-net/rose.svg"
+  },
+  {
+    "slug": "plante",
+    "nom": "Plante en pot",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "plante verte",
+      "maison",
+      "pot",
+      "jardinage"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/plante.svg",
+    "fichierNet": "svg-net/plante.svg"
+  },
+  {
+    "slug": "erable",
+    "nom": "Feuille d’érable",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "automne",
+      "canada",
+      "feuille",
+      "arbre"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/erable.svg",
+    "fichierNet": "svg-net/erable.svg"
+  },
+  {
+    "slug": "coucher-de-soleil",
+    "nom": "Coucher de soleil",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "soir",
+      "mer",
+      "horizon",
+      "vacances"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/coucher-de-soleil.svg",
+    "fichierNet": "svg-net/coucher-de-soleil.svg"
+  },
+  {
+    "slug": "coquillage",
+    "nom": "Coquillage",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "plage",
+      "mer",
+      "coquille saint-jacques",
+      "vacances"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/coquillage.svg",
+    "fichierNet": "svg-net/coquillage.svg"
+  },
+  {
+    "slug": "bonhomme-de-neige",
+    "nom": "Bonhomme de neige",
+    "categorie": "nature",
+    "categorieNom": "Nature & météo",
+    "motsCles": [
+      "neige",
+      "hiver",
+      "noël",
+      "froid"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/bonhomme-de-neige.svg",
+    "fichierNet": "svg-net/bonhomme-de-neige.svg"
+  },
+  {
+    "slug": "chat",
+    "nom": "Chat",
+    "categorie": "animaux",
+    "categorieNom": "Animaux",
+    "motsCles": [
+      "chaton",
+      "miaou",
+      "animal",
+      "félin"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/chat.svg",
+    "fichierNet": "svg-net/chat.svg"
+  },
+  {
+    "slug": "chien",
+    "nom": "Chien",
+    "categorie": "animaux",
+    "categorieNom": "Animaux",
+    "motsCles": [
+      "chiot",
+      "ouaf",
+      "animal",
+      "toutou"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/chien.svg",
+    "fichierNet": "svg-net/chien.svg"
+  },
+  {
+    "slug": "ours",
+    "nom": "Ours",
+    "categorie": "animaux",
+    "categorieNom": "Animaux",
+    "motsCles": [
+      "nounours",
+      "forêt",
+      "animal",
+      "peluche"
+    ],
+    "fond": "#FF5A3C",
+    "fichier": "svg/ours.svg",
+    "fichierNet": "svg-net/ours.svg"
+  },
+  {
+    "slug": "lapin",
+    "nom": "Lapin",
+    "categorie": "animaux",
+    "categorieNom": "Animaux",
+    "motsCles": [
+      "pâques",
+      "oreilles",
+      "animal",
+      "carotte"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/lapin.svg",
+    "fichierNet": "svg-net/lapin.svg"
+  },
+  {
+    "slug": "cochon",
+    "nom": "Cochon",
+    "categorie": "animaux",
+    "categorieNom": "Animaux",
+    "motsCles": [
+      "ferme",
+      "groin",
+      "animal",
+      "porc"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/cochon.svg",
+    "fichierNet": "svg-net/cochon.svg"
+  },
+  {
+    "slug": "grenouille",
+    "nom": "Grenouille",
+    "categorie": "animaux",
+    "categorieNom": "Animaux",
+    "motsCles": [
+      "mare",
+      "crapaud",
+      "animal",
+      "vert"
+    ],
+    "fond": "#FF5A3C",
+    "fichier": "svg/grenouille.svg",
+    "fichierNet": "svg-net/grenouille.svg"
+  },
+  {
+    "slug": "poussin",
+    "nom": "Poussin",
+    "categorie": "animaux",
+    "categorieNom": "Animaux",
+    "motsCles": [
+      "poule",
+      "pâques",
+      "animal",
+      "bébé"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/poussin.svg",
+    "fichierNet": "svg-net/poussin.svg"
+  },
+  {
+    "slug": "panda",
+    "nom": "Panda",
+    "categorie": "animaux",
+    "categorieNom": "Animaux",
+    "motsCles": [
+      "bambou",
+      "chine",
+      "animal",
+      "noir et blanc"
+    ],
+    "fond": "#FF5A3C",
+    "fichier": "svg/panda.svg",
+    "fichierNet": "svg-net/panda.svg"
+  },
+  {
+    "slug": "souris",
+    "nom": "Souris",
+    "categorie": "animaux",
+    "categorieNom": "Animaux",
+    "motsCles": [
+      "rongeur",
+      "fromage",
+      "animal",
+      "petite"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/souris.svg",
+    "fichierNet": "svg-net/souris.svg"
+  },
+  {
+    "slug": "renard",
+    "nom": "Renard",
+    "categorie": "animaux",
+    "categorieNom": "Animaux",
+    "motsCles": [
+      "forêt",
+      "rusé",
+      "animal",
+      "roux"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/renard.svg",
+    "fichierNet": "svg-net/renard.svg"
+  },
+  {
+    "slug": "hibou",
+    "nom": "Hibou",
+    "categorie": "animaux",
+    "categorieNom": "Animaux",
+    "motsCles": [
+      "chouette",
+      "nuit",
+      "oiseau",
+      "sage"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/hibou.svg",
+    "fichierNet": "svg-net/hibou.svg"
+  },
+  {
+    "slug": "poisson",
+    "nom": "Poisson",
+    "categorie": "animaux",
+    "categorieNom": "Animaux",
+    "motsCles": [
+      "mer",
+      "aquarium",
+      "animal",
+      "pêche"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/poisson.svg",
+    "fichierNet": "svg-net/poisson.svg"
+  },
+  {
+    "slug": "papillon",
+    "nom": "Papillon",
+    "categorie": "animaux",
+    "categorieNom": "Animaux",
+    "motsCles": [
+      "insecte",
+      "printemps",
+      "ailes",
+      "jardin"
+    ],
+    "fond": "#FF5A3C",
+    "fichier": "svg/papillon.svg",
+    "fichierNet": "svg-net/papillon.svg"
+  },
+  {
+    "slug": "coccinelle",
+    "nom": "Coccinelle",
+    "categorie": "animaux",
+    "categorieNom": "Animaux",
+    "motsCles": [
+      "insecte",
+      "chance",
+      "bête à bon dieu",
+      "jardin"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/coccinelle.svg",
+    "fichierNet": "svg-net/coccinelle.svg"
+  },
+  {
+    "slug": "serpent",
+    "nom": "Serpent",
+    "categorie": "animaux",
+    "categorieNom": "Animaux",
+    "motsCles": [
+      "reptile",
+      "animal",
+      "sss",
+      "venin"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/serpent.svg",
+    "fichierNet": "svg-net/serpent.svg"
+  },
+  {
+    "slug": "escargot",
+    "nom": "Escargot",
+    "categorie": "animaux",
+    "categorieNom": "Animaux",
+    "motsCles": [
+      "lent",
+      "coquille",
+      "jardin",
+      "limace"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/escargot.svg",
+    "fichierNet": "svg-net/escargot.svg"
+  },
+  {
+    "slug": "tortue",
+    "nom": "Tortue",
+    "categorie": "animaux",
+    "categorieNom": "Animaux",
+    "motsCles": [
+      "lente",
+      "carapace",
+      "animal",
+      "reptile"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/tortue.svg",
+    "fichierNet": "svg-net/tortue.svg"
+  },
+  {
+    "slug": "pieuvre",
+    "nom": "Pieuvre",
+    "categorie": "animaux",
+    "categorieNom": "Animaux",
+    "motsCles": [
+      "poulpe",
+      "mer",
+      "tentacules",
+      "animal"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/pieuvre.svg",
+    "fichierNet": "svg-net/pieuvre.svg"
+  },
+  {
+    "slug": "baleine",
+    "nom": "Baleine",
+    "categorie": "animaux",
+    "categorieNom": "Animaux",
+    "motsCles": [
+      "mer",
+      "océan",
+      "géante",
+      "animal"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/baleine.svg",
+    "fichierNet": "svg-net/baleine.svg"
+  },
+  {
+    "slug": "abeille",
+    "nom": "Abeille",
+    "categorie": "animaux",
+    "categorieNom": "Animaux",
+    "motsCles": [
+      "miel",
+      "insecte",
+      "bzz",
+      "jardin"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/abeille.svg",
+    "fichierNet": "svg-net/abeille.svg"
+  },
+  {
+    "slug": "pingouin",
+    "nom": "Pingouin",
+    "categorie": "animaux",
+    "categorieNom": "Animaux",
+    "motsCles": [
+      "manchot",
+      "banquise",
+      "froid",
+      "animal"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/pingouin.svg",
+    "fichierNet": "svg-net/pingouin.svg"
+  },
+  {
+    "slug": "lion",
+    "nom": "Lion",
+    "categorie": "animaux",
+    "categorieNom": "Animaux",
+    "motsCles": [
+      "roi",
+      "savane",
+      "crinière",
+      "animal"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/lion.svg",
+    "fichierNet": "svg-net/lion.svg"
+  },
+  {
+    "slug": "vache",
+    "nom": "Vache",
+    "categorie": "animaux",
+    "categorieNom": "Animaux",
+    "motsCles": [
+      "ferme",
+      "lait",
+      "meuh",
+      "animal"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/vache.svg",
+    "fichierNet": "svg-net/vache.svg"
+  },
+  {
+    "slug": "crabe",
+    "nom": "Crabe",
+    "categorie": "animaux",
+    "categorieNom": "Animaux",
+    "motsCles": [
+      "mer",
+      "plage",
+      "pinces",
+      "animal"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/crabe.svg",
+    "fichierNet": "svg-net/crabe.svg"
+  },
+  {
+    "slug": "mouton",
+    "nom": "Mouton",
+    "categorie": "animaux",
+    "categorieNom": "Animaux",
+    "motsCles": [
+      "laine",
+      "ferme",
+      "bêê",
+      "animal"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/mouton.svg",
+    "fichierNet": "svg-net/mouton.svg"
+  },
+  {
+    "slug": "cerises",
+    "nom": "Cerises",
+    "categorie": "nourriture",
+    "categorieNom": "Nourriture",
+    "motsCles": [
+      "fruit",
+      "été",
+      "rouge",
+      "cerisier"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/cerises.svg",
+    "fichierNet": "svg-net/cerises.svg"
+  },
+  {
+    "slug": "pomme",
+    "nom": "Pomme",
+    "categorie": "nourriture",
+    "categorieNom": "Nourriture",
+    "motsCles": [
+      "fruit",
+      "rouge",
+      "croquer",
+      "verger"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/pomme.svg",
+    "fichierNet": "svg-net/pomme.svg"
+  },
+  {
+    "slug": "banane",
+    "nom": "Banane",
+    "categorie": "nourriture",
+    "categorieNom": "Nourriture",
+    "motsCles": [
+      "fruit",
+      "jaune",
+      "singe",
+      "tropical"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/banane.svg",
+    "fichierNet": "svg-net/banane.svg"
+  },
+  {
+    "slug": "fraise",
+    "nom": "Fraise",
+    "categorie": "nourriture",
+    "categorieNom": "Nourriture",
+    "motsCles": [
+      "fruit",
+      "rouge",
+      "été",
+      "dessert"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/fraise.svg",
+    "fichierNet": "svg-net/fraise.svg"
+  },
+  {
+    "slug": "citron",
+    "nom": "Citron",
+    "categorie": "nourriture",
+    "categorieNom": "Nourriture",
+    "motsCles": [
+      "fruit",
+      "acide",
+      "jaune",
+      "agrume"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/citron.svg",
+    "fichierNet": "svg-net/citron.svg"
+  },
+  {
+    "slug": "pasteque",
+    "nom": "Pastèque",
+    "categorie": "nourriture",
+    "categorieNom": "Nourriture",
+    "motsCles": [
+      "fruit",
+      "été",
+      "melon d'eau",
+      "tranche"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/pasteque.svg",
+    "fichierNet": "svg-net/pasteque.svg"
+  },
+  {
+    "slug": "avocat",
+    "nom": "Avocat",
+    "categorie": "nourriture",
+    "categorieNom": "Nourriture",
+    "motsCles": [
+      "fruit",
+      "guacamole",
+      "vert",
+      "noyau"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/avocat.svg",
+    "fichierNet": "svg-net/avocat.svg"
+  },
+  {
+    "slug": "carotte",
+    "nom": "Carotte",
+    "categorie": "nourriture",
+    "categorieNom": "Nourriture",
+    "motsCles": [
+      "légume",
+      "orange",
+      "lapin",
+      "potager"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/carotte.svg",
+    "fichierNet": "svg-net/carotte.svg"
+  },
+  {
+    "slug": "pizza",
+    "nom": "Pizza",
+    "categorie": "nourriture",
+    "categorieNom": "Nourriture",
+    "motsCles": [
+      "italie",
+      "part",
+      "fromage",
+      "repas"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/pizza.svg",
+    "fichierNet": "svg-net/pizza.svg"
+  },
+  {
+    "slug": "burger",
+    "nom": "Burger",
+    "categorie": "nourriture",
+    "categorieNom": "Nourriture",
+    "motsCles": [
+      "hamburger",
+      "fast-food",
+      "repas",
+      "sandwich"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/burger.svg",
+    "fichierNet": "svg-net/burger.svg"
+  },
+  {
+    "slug": "frites",
+    "nom": "Frites",
+    "categorie": "nourriture",
+    "categorieNom": "Nourriture",
+    "motsCles": [
+      "fast-food",
+      "pommes de terre",
+      "belgique",
+      "cornet"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/frites.svg",
+    "fichierNet": "svg-net/frites.svg"
+  },
+  {
+    "slug": "donut",
+    "nom": "Donut",
+    "categorie": "nourriture",
+    "categorieNom": "Nourriture",
+    "motsCles": [
+      "beignet",
+      "sucré",
+      "dessert",
+      "glaçage"
+    ],
+    "fond": "#FF5A3C",
+    "fichier": "svg/donut.svg",
+    "fichierNet": "svg-net/donut.svg"
+  },
+  {
+    "slug": "glace",
+    "nom": "Glace",
+    "categorie": "nourriture",
+    "categorieNom": "Nourriture",
+    "motsCles": [
+      "crème glacée",
+      "été",
+      "dessert",
+      "cornet"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/glace.svg",
+    "fichierNet": "svg-net/glace.svg"
+  },
+  {
+    "slug": "gateau",
+    "nom": "Gâteau",
+    "categorie": "nourriture",
+    "categorieNom": "Nourriture",
+    "motsCles": [
+      "anniversaire",
+      "bougie",
+      "dessert",
+      "fête"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/gateau.svg",
+    "fichierNet": "svg-net/gateau.svg"
+  },
+  {
+    "slug": "cafe",
+    "nom": "Café",
+    "categorie": "nourriture",
+    "categorieNom": "Nourriture",
+    "motsCles": [
+      "tasse",
+      "boisson chaude",
+      "matin",
+      "pause"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/cafe.svg",
+    "fichierNet": "svg-net/cafe.svg"
+  },
+  {
+    "slug": "oeuf",
+    "nom": "Œuf au plat",
+    "categorie": "nourriture",
+    "categorieNom": "Nourriture",
+    "motsCles": [
+      "œuf au plat",
+      "petit-déjeuner",
+      "cuisine",
+      "jaune"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/oeuf.svg",
+    "fichierNet": "svg-net/oeuf.svg"
+  },
+  {
+    "slug": "bonbon",
+    "nom": "Bonbon",
+    "categorie": "nourriture",
+    "categorieNom": "Nourriture",
+    "motsCles": [
+      "sucrerie",
+      "friandise",
+      "papillote",
+      "sucré"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/bonbon.svg",
+    "fichierNet": "svg-net/bonbon.svg"
+  },
+  {
+    "slug": "sucette",
+    "nom": "Sucette",
+    "categorie": "nourriture",
+    "categorieNom": "Nourriture",
+    "motsCles": [
+      "bonbon",
+      "friandise",
+      "spirale",
+      "sucré"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/sucette.svg",
+    "fichierNet": "svg-net/sucette.svg"
+  },
+  {
+    "slug": "cookie",
+    "nom": "Cookie",
+    "categorie": "nourriture",
+    "categorieNom": "Nourriture",
+    "motsCles": [
+      "biscuit",
+      "gâteau",
+      "chocolat",
+      "goûter"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/cookie.svg",
+    "fichierNet": "svg-net/cookie.svg"
+  },
+  {
+    "slug": "ananas",
+    "nom": "Ananas",
+    "categorie": "nourriture",
+    "categorieNom": "Nourriture",
+    "motsCles": [
+      "fruit",
+      "tropical",
+      "exotique",
+      "jaune"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/ananas.svg",
+    "fichierNet": "svg-net/ananas.svg"
+  },
+  {
+    "slug": "raisin",
+    "nom": "Raisin",
+    "categorie": "nourriture",
+    "categorieNom": "Nourriture",
+    "motsCles": [
+      "fruit",
+      "grappe",
+      "vigne",
+      "vendanges"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/raisin.svg",
+    "fichierNet": "svg-net/raisin.svg"
+  },
+  {
+    "slug": "croissant",
+    "nom": "Croissant",
+    "categorie": "nourriture",
+    "categorieNom": "Nourriture",
+    "motsCles": [
+      "viennoiserie",
+      "petit-déjeuner",
+      "boulangerie",
+      "france"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/croissant.svg",
+    "fichierNet": "svg-net/croissant.svg"
+  },
+  {
+    "slug": "fromage",
+    "nom": "Fromage",
+    "categorie": "nourriture",
+    "categorieNom": "Nourriture",
+    "motsCles": [
+      "emmental",
+      "france",
+      "souris",
+      "apéro"
+    ],
+    "fond": "#FF5A3C",
+    "fichier": "svg/fromage.svg",
+    "fichierNet": "svg-net/fromage.svg"
+  },
+  {
+    "slug": "tomate",
+    "nom": "Tomate",
+    "categorie": "nourriture",
+    "categorieNom": "Nourriture",
+    "motsCles": [
+      "légume",
+      "rouge",
+      "potager",
+      "salade"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/tomate.svg",
+    "fichierNet": "svg-net/tomate.svg"
+  },
+  {
+    "slug": "brocoli",
+    "nom": "Brocoli",
+    "categorie": "nourriture",
+    "categorieNom": "Nourriture",
+    "motsCles": [
+      "légume",
+      "vert",
+      "chou",
+      "santé"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/brocoli.svg",
+    "fichierNet": "svg-net/brocoli.svg"
+  },
+  {
+    "slug": "poire",
+    "nom": "Poire",
+    "categorie": "nourriture",
+    "categorieNom": "Nourriture",
+    "motsCles": [
+      "fruit",
+      "verger",
+      "automne",
+      "jaune"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/poire.svg",
+    "fichierNet": "svg-net/poire.svg"
+  },
+  {
+    "slug": "baguette",
+    "nom": "Baguette",
+    "categorie": "nourriture",
+    "categorieNom": "Nourriture",
+    "motsCles": [
+      "pain",
+      "boulangerie",
+      "france",
+      "repas"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/baguette.svg",
+    "fichierNet": "svg-net/baguette.svg"
+  },
+  {
+    "slug": "couronne",
+    "nom": "Couronne",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "roi",
+      "reine",
+      "royal",
+      "galette"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/couronne.svg",
+    "fichierNet": "svg-net/couronne.svg"
+  },
+  {
+    "slug": "diamant",
+    "nom": "Diamant",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "bijou",
+      "précieux",
+      "luxe",
+      "pierre"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/diamant.svg",
+    "fichierNet": "svg-net/diamant.svg"
+  },
+  {
+    "slug": "ancre",
+    "nom": "Ancre",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "bateau",
+      "marin",
+      "mer",
+      "port"
+    ],
+    "fond": "#FF5A3C",
+    "fichier": "svg/ancre.svg",
+    "fichierNet": "svg-net/ancre.svg"
+  },
+  {
+    "slug": "cadeau",
+    "nom": "Cadeau",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "paquet",
+      "anniversaire",
+      "noël",
+      "surprise"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/cadeau.svg",
+    "fichierNet": "svg-net/cadeau.svg"
+  },
+  {
+    "slug": "ballon",
+    "nom": "Ballon",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "fête",
+      "anniversaire",
+      "baudruche",
+      "gonflable"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/ballon.svg",
+    "fichierNet": "svg-net/ballon.svg"
+  },
+  {
+    "slug": "ampoule",
+    "nom": "Ampoule",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "idée",
+      "lumière",
+      "lampe",
+      "inspiration"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/ampoule.svg",
+    "fichierNet": "svg-net/ampoule.svg"
+  },
+  {
+    "slug": "cle",
+    "nom": "Clé",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "serrure",
+      "ouvrir",
+      "porte",
+      "accès"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/cle.svg",
+    "fichierNet": "svg-net/cle.svg"
+  },
+  {
+    "slug": "cadenas",
+    "nom": "Cadenas",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "verrou",
+      "sécurité",
+      "fermé",
+      "protégé"
+    ],
+    "fond": "#FF5A3C",
+    "fichier": "svg/cadenas.svg",
+    "fichierNet": "svg-net/cadenas.svg"
+  },
+  {
+    "slug": "loupe",
+    "nom": "Loupe",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "chercher",
+      "recherche",
+      "zoom",
+      "enquête"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/loupe.svg",
+    "fichierNet": "svg-net/loupe.svg"
+  },
+  {
+    "slug": "reveil",
+    "nom": "Réveil",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "heure",
+      "matin",
+      "alarme",
+      "horloge"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/reveil.svg",
+    "fichierNet": "svg-net/reveil.svg"
+  },
+  {
+    "slug": "telephone",
+    "nom": "Téléphone",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "portable",
+      "smartphone",
+      "appel",
+      "mobile"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/telephone.svg",
+    "fichierNet": "svg-net/telephone.svg"
+  },
+  {
+    "slug": "appareil-photo",
+    "nom": "Appareil photo",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "photo",
+      "image",
+      "souvenir",
+      "objectif"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/appareil-photo.svg",
+    "fichierNet": "svg-net/appareil-photo.svg"
+  },
+  {
+    "slug": "bombe",
+    "nom": "Bombe",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "explosion",
+      "danger",
+      "mèche",
+      "boum"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/bombe.svg",
+    "fichierNet": "svg-net/bombe.svg"
+  },
+  {
+    "slug": "fusee",
+    "nom": "Fusée",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "espace",
+      "décollage",
+      "lancement",
+      "vitesse"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/fusee.svg",
+    "fichierNet": "svg-net/fusee.svg"
+  },
+  {
+    "slug": "enveloppe",
+    "nom": "Enveloppe",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "courrier",
+      "lettre",
+      "mail",
+      "message"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/enveloppe.svg",
+    "fichierNet": "svg-net/enveloppe.svg"
+  },
+  {
+    "slug": "crayon",
+    "nom": "Crayon",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "écrire",
+      "dessiner",
+      "modifier",
+      "école"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/crayon.svg",
+    "fichierNet": "svg-net/crayon.svg"
+  },
+  {
+    "slug": "maison",
+    "nom": "Maison",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "accueil",
+      "domicile",
+      "foyer",
+      "home"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/maison.svg",
+    "fichierNet": "svg-net/maison.svg"
+  },
+  {
+    "slug": "trophee",
+    "nom": "Trophée",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "coupe",
+      "victoire",
+      "champion",
+      "gagner"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/trophee.svg",
+    "fichierNet": "svg-net/trophee.svg"
+  },
+  {
+    "slug": "de",
+    "nom": "Dé",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "jeu",
+      "hasard",
+      "chance",
+      "société"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/de.svg",
+    "fichierNet": "svg-net/de.svg"
+  },
+  {
+    "slug": "casque",
+    "nom": "Casque audio",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "écouteurs",
+      "musique",
+      "audio",
+      "écouter"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/casque.svg",
+    "fichierNet": "svg-net/casque.svg"
+  },
+  {
+    "slug": "livre",
+    "nom": "Livre",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "lecture",
+      "lire",
+      "école",
+      "histoire"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/livre.svg",
+    "fichierNet": "svg-net/livre.svg"
+  },
+  {
+    "slug": "cloche",
+    "nom": "Cloche",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "notification",
+      "sonnerie",
+      "alerte",
+      "ding"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/cloche.svg",
+    "fichierNet": "svg-net/cloche.svg"
+  },
+  {
+    "slug": "drapeau",
+    "nom": "Drapeau",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "repère",
+      "signal",
+      "objectif",
+      "fanion"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/drapeau.svg",
+    "fichierNet": "svg-net/drapeau.svg"
+  },
+  {
+    "slug": "epingle",
+    "nom": "Épingle",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "lieu",
+      "carte",
+      "position",
+      "adresse"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/epingle.svg",
+    "fichierNet": "svg-net/epingle.svg"
+  },
+  {
+    "slug": "pile",
+    "nom": "Pile",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "batterie",
+      "énergie",
+      "charge",
+      "recharger"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/pile.svg",
+    "fichierNet": "svg-net/pile.svg"
+  },
+  {
+    "slug": "parapluie",
+    "nom": "Parapluie",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "pluie",
+      "protection",
+      "météo",
+      "abri"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/parapluie.svg",
+    "fichierNet": "svg-net/parapluie.svg"
+  },
+  {
+    "slug": "lunettes",
+    "nom": "Lunettes",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "vue",
+      "lire",
+      "intello",
+      "soleil"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/lunettes.svg",
+    "fichierNet": "svg-net/lunettes.svg"
+  },
+  {
+    "slug": "bougie",
+    "nom": "Bougie",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "flamme",
+      "lumière",
+      "anniversaire",
+      "ambiance"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/bougie.svg",
+    "fichierNet": "svg-net/bougie.svg"
+  },
+  {
+    "slug": "marteau",
+    "nom": "Marteau",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "outil",
+      "bricolage",
+      "clou",
+      "construire"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/marteau.svg",
+    "fichierNet": "svg-net/marteau.svg"
+  },
+  {
+    "slug": "sablier",
+    "nom": "Sablier",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "temps",
+      "attendre",
+      "chrono",
+      "patience"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/sablier.svg",
+    "fichierNet": "svg-net/sablier.svg"
+  },
+  {
+    "slug": "ordinateur",
+    "nom": "Ordinateur",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "portable",
+      "écran",
+      "travail",
+      "internet"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/ordinateur.svg",
+    "fichierNet": "svg-net/ordinateur.svg"
+  },
+  {
+    "slug": "aimant",
+    "nom": "Aimant",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "attirer",
+      "magnétique",
+      "physique",
+      "coller"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/aimant.svg",
+    "fichierNet": "svg-net/aimant.svg"
+  },
+  {
+    "slug": "t-shirt",
+    "nom": "T-shirt",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "vêtement",
+      "habit",
+      "mode",
+      "tee-shirt"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/t-shirt.svg",
+    "fichierNet": "svg-net/t-shirt.svg"
+  },
+  {
+    "slug": "coffre",
+    "nom": "Coffre au trésor",
+    "categorie": "objets",
+    "categorieNom": "Objets",
+    "motsCles": [
+      "trésor",
+      "pirate",
+      "or",
+      "butin"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/coffre.svg",
+    "fichierNet": "svg-net/coffre.svg"
+  },
+  {
+    "slug": "voiture",
+    "nom": "Voiture",
+    "categorie": "voyages",
+    "categorieNom": "Voyages & transports",
+    "motsCles": [
+      "auto",
+      "rouler",
+      "route",
+      "conduire"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/voiture.svg",
+    "fichierNet": "svg-net/voiture.svg"
+  },
+  {
+    "slug": "bus",
+    "nom": "Bus",
+    "categorie": "voyages",
+    "categorieNom": "Voyages & transports",
+    "motsCles": [
+      "autobus",
+      "transport en commun",
+      "école",
+      "ville"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/bus.svg",
+    "fichierNet": "svg-net/bus.svg"
+  },
+  {
+    "slug": "train",
+    "nom": "Train",
+    "categorie": "voyages",
+    "categorieNom": "Voyages & transports",
+    "motsCles": [
+      "métro",
+      "tram",
+      "gare",
+      "rail"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/train.svg",
+    "fichierNet": "svg-net/train.svg"
+  },
+  {
+    "slug": "avion",
+    "nom": "Avion",
+    "categorie": "voyages",
+    "categorieNom": "Voyages & transports",
+    "motsCles": [
+      "vol",
+      "vacances",
+      "aéroport",
+      "voyage"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/avion.svg",
+    "fichierNet": "svg-net/avion.svg"
+  },
+  {
+    "slug": "helicoptere",
+    "nom": "Hélicoptère",
+    "categorie": "voyages",
+    "categorieNom": "Voyages & transports",
+    "motsCles": [
+      "hélico",
+      "vol",
+      "secours",
+      "hélice"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/helicoptere.svg",
+    "fichierNet": "svg-net/helicoptere.svg"
+  },
+  {
+    "slug": "voilier",
+    "nom": "Voilier",
+    "categorie": "voyages",
+    "categorieNom": "Voyages & transports",
+    "motsCles": [
+      "bateau",
+      "voile",
+      "mer",
+      "croisière"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/voilier.svg",
+    "fichierNet": "svg-net/voilier.svg"
+  },
+  {
+    "slug": "sous-marin",
+    "nom": "Sous-marin",
+    "categorie": "voyages",
+    "categorieNom": "Voyages & transports",
+    "motsCles": [
+      "mer",
+      "plongée",
+      "profondeurs",
+      "périscope"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/sous-marin.svg",
+    "fichierNet": "svg-net/sous-marin.svg"
+  },
+  {
+    "slug": "montgolfiere",
+    "nom": "Montgolfière",
+    "categorie": "voyages",
+    "categorieNom": "Voyages & transports",
+    "motsCles": [
+      "ballon",
+      "vol",
+      "ciel",
+      "aventure"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/montgolfiere.svg",
+    "fichierNet": "svg-net/montgolfiere.svg"
+  },
+  {
+    "slug": "valise",
+    "nom": "Valise",
+    "categorie": "voyages",
+    "categorieNom": "Voyages & transports",
+    "motsCles": [
+      "bagage",
+      "vacances",
+      "départ",
+      "voyage"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/valise.svg",
+    "fichierNet": "svg-net/valise.svg"
+  },
+  {
+    "slug": "boussole",
+    "nom": "Boussole",
+    "categorie": "voyages",
+    "categorieNom": "Voyages & transports",
+    "motsCles": [
+      "nord",
+      "orientation",
+      "randonnée",
+      "direction"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/boussole.svg",
+    "fichierNet": "svg-net/boussole.svg"
+  },
+  {
+    "slug": "carte",
+    "nom": "Carte",
+    "categorie": "voyages",
+    "categorieNom": "Voyages & transports",
+    "motsCles": [
+      "plan",
+      "itinéraire",
+      "trésor",
+      "chemin"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/carte.svg",
+    "fichierNet": "svg-net/carte.svg"
+  },
+  {
+    "slug": "tente",
+    "nom": "Tente",
+    "categorie": "voyages",
+    "categorieNom": "Voyages & transports",
+    "motsCles": [
+      "camping",
+      "nature",
+      "bivouac",
+      "vacances"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/tente.svg",
+    "fichierNet": "svg-net/tente.svg"
+  },
+  {
+    "slug": "phare",
+    "nom": "Phare",
+    "categorie": "voyages",
+    "categorieNom": "Voyages & transports",
+    "motsCles": [
+      "mer",
+      "côte",
+      "lumière",
+      "bretagne"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/phare.svg",
+    "fichierNet": "svg-net/phare.svg"
+  },
+  {
+    "slug": "feu-tricolore",
+    "nom": "Feu tricolore",
+    "categorie": "voyages",
+    "categorieNom": "Voyages & transports",
+    "motsCles": [
+      "circulation",
+      "stop",
+      "route",
+      "signalisation"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/feu-tricolore.svg",
+    "fichierNet": "svg-net/feu-tricolore.svg"
+  },
+  {
+    "slug": "billet",
+    "nom": "Billet",
+    "categorie": "voyages",
+    "categorieNom": "Voyages & transports",
+    "motsCles": [
+      "ticket",
+      "entrée",
+      "cinéma",
+      "concert"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/billet.svg",
+    "fichierNet": "svg-net/billet.svg"
+  },
+  {
+    "slug": "football",
+    "nom": "Ballon de foot",
+    "categorie": "loisirs",
+    "categorieNom": "Sport & loisirs",
+    "motsCles": [
+      "foot",
+      "sport",
+      "match",
+      "but"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/football.svg",
+    "fichierNet": "svg-net/football.svg"
+  },
+  {
+    "slug": "basket",
+    "nom": "Ballon de basket",
+    "categorie": "loisirs",
+    "categorieNom": "Sport & loisirs",
+    "motsCles": [
+      "basketball",
+      "sport",
+      "panier",
+      "ballon"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/basket.svg",
+    "fichierNet": "svg-net/basket.svg"
+  },
+  {
+    "slug": "tennis",
+    "nom": "Balle de tennis",
+    "categorie": "loisirs",
+    "categorieNom": "Sport & loisirs",
+    "motsCles": [
+      "sport",
+      "raquette",
+      "balle",
+      "jeu"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/tennis.svg",
+    "fichierNet": "svg-net/tennis.svg"
+  },
+  {
+    "slug": "guitare",
+    "nom": "Guitare",
+    "categorie": "loisirs",
+    "categorieNom": "Sport & loisirs",
+    "motsCles": [
+      "musique",
+      "instrument",
+      "concert",
+      "rock"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/guitare.svg",
+    "fichierNet": "svg-net/guitare.svg"
+  },
+  {
+    "slug": "micro",
+    "nom": "Micro",
+    "categorie": "loisirs",
+    "categorieNom": "Sport & loisirs",
+    "motsCles": [
+      "chanter",
+      "karaoké",
+      "musique",
+      "podcast"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/micro.svg",
+    "fichierNet": "svg-net/micro.svg"
+  },
+  {
+    "slug": "notes",
+    "nom": "Notes de musique",
+    "categorie": "loisirs",
+    "categorieNom": "Sport & loisirs",
+    "motsCles": [
+      "musique",
+      "chanson",
+      "mélodie",
+      "son"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/notes.svg",
+    "fichierNet": "svg-net/notes.svg"
+  },
+  {
+    "slug": "manette",
+    "nom": "Manette",
+    "categorie": "loisirs",
+    "categorieNom": "Sport & loisirs",
+    "motsCles": [
+      "jeu vidéo",
+      "console",
+      "gamer",
+      "jouer"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/manette.svg",
+    "fichierNet": "svg-net/manette.svg"
+  },
+  {
+    "slug": "puzzle",
+    "nom": "Puzzle",
+    "categorie": "loisirs",
+    "categorieNom": "Sport & loisirs",
+    "motsCles": [
+      "pièce",
+      "jeu",
+      "casse-tête",
+      "solution"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/puzzle.svg",
+    "fichierNet": "svg-net/puzzle.svg"
+  },
+  {
+    "slug": "palette",
+    "nom": "Palette",
+    "categorie": "loisirs",
+    "categorieNom": "Sport & loisirs",
+    "motsCles": [
+      "peinture",
+      "art",
+      "dessin",
+      "couleurs"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/palette.svg",
+    "fichierNet": "svg-net/palette.svg"
+  },
+  {
+    "slug": "pion",
+    "nom": "Pion",
+    "categorie": "loisirs",
+    "categorieNom": "Sport & loisirs",
+    "motsCles": [
+      "échecs",
+      "jeu de société",
+      "stratégie",
+      "plateau"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/pion.svg",
+    "fichierNet": "svg-net/pion.svg"
+  },
+  {
+    "slug": "flechettes",
+    "nom": "Fléchettes",
+    "categorie": "loisirs",
+    "categorieNom": "Sport & loisirs",
+    "motsCles": [
+      "jeu",
+      "bar",
+      "viser",
+      "dans le mille"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/flechettes.svg",
+    "fichierNet": "svg-net/flechettes.svg"
+  },
+  {
+    "slug": "medaille",
+    "nom": "Médaille",
+    "categorie": "loisirs",
+    "categorieNom": "Sport & loisirs",
+    "motsCles": [
+      "victoire",
+      "champion",
+      "or",
+      "podium"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/medaille.svg",
+    "fichierNet": "svg-net/medaille.svg"
+  },
+  {
+    "slug": "quille",
+    "nom": "Quille",
+    "categorie": "loisirs",
+    "categorieNom": "Sport & loisirs",
+    "motsCles": [
+      "bowling",
+      "strike",
+      "jeu",
+      "boule"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/quille.svg",
+    "fichierNet": "svg-net/quille.svg"
+  },
+  {
+    "slug": "cerf-volant",
+    "nom": "Cerf-volant",
+    "categorie": "loisirs",
+    "categorieNom": "Sport & loisirs",
+    "motsCles": [
+      "vent",
+      "plage",
+      "jouer",
+      "ciel"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/cerf-volant.svg",
+    "fichierNet": "svg-net/cerf-volant.svg"
+  },
+  {
+    "slug": "haltere",
+    "nom": "Haltère",
+    "categorie": "loisirs",
+    "categorieNom": "Sport & loisirs",
+    "motsCles": [
+      "muscu",
+      "sport",
+      "force",
+      "salle de sport"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/haltere.svg",
+    "fichierNet": "svg-net/haltere.svg"
+  },
+  {
+    "slug": "tambour",
+    "nom": "Tambour",
+    "categorie": "loisirs",
+    "categorieNom": "Sport & loisirs",
+    "motsCles": [
+      "musique",
+      "percussion",
+      "rythme",
+      "batterie"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/tambour.svg",
+    "fichierNet": "svg-net/tambour.svg"
+  },
+  {
+    "slug": "oeil",
+    "nom": "Œil",
+    "categorie": "etrange",
+    "categorieNom": "Étrange",
+    "motsCles": [
+      "regarder",
+      "vue",
+      "voir",
+      "surveiller"
+    ],
+    "fond": "#FF5A3C",
+    "fichier": "svg/oeil.svg",
+    "fichierNet": "svg-net/oeil.svg"
+  },
+  {
+    "slug": "tete-de-mort",
+    "nom": "Tête de mort",
+    "categorie": "etrange",
+    "categorieNom": "Étrange",
+    "motsCles": [
+      "crâne",
+      "danger",
+      "pirate",
+      "halloween"
+    ],
+    "fond": "#FF5A3C",
+    "fichier": "svg/tete-de-mort.svg",
+    "fichierNet": "svg-net/tete-de-mort.svg"
+  },
+  {
+    "slug": "fantome",
+    "nom": "Fantôme",
+    "categorie": "etrange",
+    "categorieNom": "Étrange",
+    "motsCles": [
+      "spectre",
+      "halloween",
+      "bouh",
+      "esprit"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/fantome.svg",
+    "fichierNet": "svg-net/fantome.svg"
+  },
+  {
+    "slug": "alien",
+    "nom": "Alien",
+    "categorie": "etrange",
+    "categorieNom": "Étrange",
+    "motsCles": [
+      "extraterrestre",
+      "espace",
+      "martien",
+      "ovni"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/alien.svg",
+    "fichierNet": "svg-net/alien.svg"
+  },
+  {
+    "slug": "robot",
+    "nom": "Robot",
+    "categorie": "etrange",
+    "categorieNom": "Étrange",
+    "motsCles": [
+      "machine",
+      "ia",
+      "automate",
+      "android"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/robot.svg",
+    "fichierNet": "svg-net/robot.svg"
+  },
+  {
+    "slug": "ovni",
+    "nom": "Ovni",
+    "categorie": "etrange",
+    "categorieNom": "Étrange",
+    "motsCles": [
+      "soucoupe volante",
+      "alien",
+      "espace",
+      "mystère"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/ovni.svg",
+    "fichierNet": "svg-net/ovni.svg"
+  },
+  {
+    "slug": "boule-de-cristal",
+    "nom": "Boule de cristal",
+    "categorie": "etrange",
+    "categorieNom": "Étrange",
+    "motsCles": [
+      "voyance",
+      "avenir",
+      "magie",
+      "mystère"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/boule-de-cristal.svg",
+    "fichierNet": "svg-net/boule-de-cristal.svg"
+  },
+  {
+    "slug": "fer-a-cheval",
+    "nom": "Fer à cheval",
+    "categorie": "etrange",
+    "categorieNom": "Étrange",
+    "motsCles": [
+      "chance",
+      "porte-bonheur",
+      "cheval",
+      "aimant"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/fer-a-cheval.svg",
+    "fichierNet": "svg-net/fer-a-cheval.svg"
+  },
+  {
+    "slug": "citrouille",
+    "nom": "Citrouille",
+    "categorie": "etrange",
+    "categorieNom": "Étrange",
+    "motsCles": [
+      "halloween",
+      "potiron",
+      "automne",
+      "lanterne"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/citrouille.svg",
+    "fichierNet": "svg-net/citrouille.svg"
+  },
+  {
+    "slug": "chapeau-de-sorciere",
+    "nom": "Chapeau de sorcière",
+    "categorie": "etrange",
+    "categorieNom": "Étrange",
+    "motsCles": [
+      "sorcière",
+      "halloween",
+      "magie",
+      "sort"
+    ],
+    "fond": "#3DD68C",
+    "fichier": "svg/chapeau-de-sorciere.svg",
+    "fichierNet": "svg-net/chapeau-de-sorciere.svg"
+  },
+  {
+    "slug": "chaudron",
+    "nom": "Chaudron",
+    "categorie": "etrange",
+    "categorieNom": "Étrange",
+    "motsCles": [
+      "potion",
+      "sorcière",
+      "magie",
+      "marmite"
+    ],
+    "fond": "#FF8FC7",
+    "fichier": "svg/chaudron.svg",
+    "fichierNet": "svg-net/chaudron.svg"
+  },
+  {
+    "slug": "licorne",
+    "nom": "Licorne",
+    "categorie": "etrange",
+    "categorieNom": "Étrange",
+    "motsCles": [
+      "magie",
+      "arc-en-ciel",
+      "cheval",
+      "féerique"
+    ],
+    "fond": "#4FB3FF",
+    "fichier": "svg/licorne.svg",
+    "fichierNet": "svg-net/licorne.svg"
+  },
+  {
+    "slug": "momie",
+    "nom": "Momie",
+    "categorie": "etrange",
+    "categorieNom": "Étrange",
+    "motsCles": [
+      "égypte",
+      "halloween",
+      "bandelettes",
+      "pharaon"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/momie.svg",
+    "fichierNet": "svg-net/momie.svg"
+  },
+  {
+    "slug": "araignee",
+    "nom": "Araignée",
+    "categorie": "etrange",
+    "categorieNom": "Étrange",
+    "motsCles": [
+      "insecte",
+      "toile",
+      "halloween",
+      "peur"
+    ],
+    "fond": "#FFC93C",
+    "fichier": "svg/araignee.svg",
+    "fichierNet": "svg-net/araignee.svg"
+  }
+]

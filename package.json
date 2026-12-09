@@ -1,0 +1,57 @@
+{
+  "name": "gros-trait",
+  "version": "2.0.0",
+  "description": "234 emojis au gros trait noir et aux aplats de couleur, en SVG, avec un composant <gt-emoji> sans dépendance.",
+  "keywords": [
+    "emoji",
+    "emojis",
+    "svg",
+    "icons",
+    "icônes",
+    "illustrations",
+    "web-component",
+    "custom-element"
+  ],
+  "homepage": "https://gros-trait.fr",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MZA-code/gros-trait.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MZA-code/gros-trait/issues"
+  },
+  "license": "(MIT AND CC-BY-4.0)",
+  "main": "gros-trait.js",
+  "unpkg": "gros-trait.js",
+  "jsdelivr": "gros-trait.js",
+  "files": [
+    "gros-trait.js",
+    "svg",
+    "svg-net",
+    "sprite.svg",
+    "icons.json",
+    "LICENSE",
+    "LICENSE-DESSINS.md"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:lib": "node scripts/build.mjs --lib",
+    "check": "node scripts/check.mjs",
+    "planche": "node scripts/planche.mjs",
+    "dev": "node scripts/serve.mjs",
+    "a11y": "node scripts/a11y.mjs",
+    "verify": "npm run check && npm run build && node scripts/verify-dist.mjs",
+    "marges": "node scripts/marges.mjs",
+    "captures": "node scripts/captures.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/rubik": "^5.3.1",
+    "@fontsource/titan-one": "^5.3.1",
+    "@resvg/resvg-js": "^2.6.2",
+    "axe-core": "^4.14.1",
+    "puppeteer-core": "^26.0.0"
+  }
+}
